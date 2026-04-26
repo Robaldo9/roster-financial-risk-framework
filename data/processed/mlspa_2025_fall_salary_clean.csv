@@ -1,0 +1,945 @@
+player_name,first_name,last_name,team_name,position,base_salary,guaranteed_compensation,source_page
+Aleksey Miranchuk,Aleksey,Miranchuk,Atlanta United,Attacking Midfield,3600000.0,4885441.0,1
+Emmanuel Latte Lath,Emmanuel,Latte Lath,Atlanta United,Center Forward,3534546.0,4030546.0,1
+Jamal Thiaré,Jamal,Thiaré,Atlanta United,Center Forward,700000.0,730000.0,1
+Cayman Togashi,Cayman,Togashi,Atlanta United,Center Forward,104000.0,104000.0,1
+Enea Mihaj,Enea,Mihaj,Atlanta United,Center-back,1030000.0,1372000.0,1
+Juan Berrocal,Juan,Berrocal,Atlanta United,Center-back,1200000.0,1200000.0,1
+Stian Gregersen,Stian,Gregersen,Atlanta United,Center-back,800000.0,920000.0,1
+Noah Cobb,Noah,Cobb,Atlanta United,Center-back,109000.0,109000.0,1
+Will Reilly,Will,Reilly,Atlanta United,Central Midfield,80622.0,80622.0,1
+Cooper Sanchez,Cooper,Sanchez,Atlanta United,Central Midfield,80622.0,80622.0,1
+Steven Alzate,Steven,Alzate,Atlanta United,Central Midfield,1125200.0,1440101.0,1
+Ajani Fortune,Ajani,Fortune,Atlanta United,Central Midfield,109000.0,109000.0,1
+Tristan Muyumba,Tristan,Muyumba,Atlanta United,Defensive Midfield,550000.0,591600.0,1
+Bartosz Slisz,Bartosz,Slisz,Atlanta United,Defensive Midfield,670000.0,870000.0,1
+Adyn Torres,Adyn,Torres,Atlanta United,Defensive Midfield,80622.0,80622.0,1
+Josh Cohen,Josh,Cohen,Atlanta United,Goalkeeper,289992.0,328492.0,1
+Brad Guzan,Brad,Guzan,Atlanta United,Goalkeeper,300000.0,312500.0,1
+Jayden Hibbert,Jayden,Hibbert,Atlanta United,Goalkeeper,80622.0,80622.0,1
+Edwin Mosquera,Edwin,Mosquera,Atlanta United,Left Wing,425000.0,455833.0,1
+Leo Afonso,Leo,Afonso,Atlanta United,Left Wing,80622.0,80622.0,1
+Saba Lobjanidze,Saba,Lobjanidze,Atlanta United,Left Wing,900000.0,998750.0,1
+Dominik Chong Qui,Dominik,Chong Qui,Atlanta United,Left-back,80622.0,80622.0,1
+Pedro Amador,Pedro,Amador,Atlanta United,Left-back,231996.0,267608.0,1
+Luke Brennan,Luke,Brennan,Atlanta United,Right Midfield,104000.0,104000.0,1
+Miguel Almirón,Miguel,Almirón,Atlanta United,Right Wing,6056000.0,7871000.0,1
+Ashton Gordon,Ashton,Gordon,Atlanta United,Right Wing,80622.0,80622.0,1
+Matthew Edwards,Matthew,Edwards,Atlanta United,Right-back,80622.0,80622.0,1
+Nyk Sessock,Nyk,Sessock,Atlanta United,Right-back,104000.0,104000.0,1
+Ronald Hernández,Ronald,Hernández,Atlanta United,Right-back,275000.0,290750.0,1
+Brooks Lennon,Brooks,Lennon,Atlanta United,Right-back,740000.0,740000.0,1
+Micah Burton,Micah,Burton,Austin FC,Attacking Midfield,104000.0,115000.0,1
+Brandon Vazquez,Brandon,Vazquez,Austin FC,Center Forward,3200000.0,3551778.0,1
+Diego Rubio,Diego,Rubio,Austin FC,Center Forward,208000.0,208000.0,1
+Brendan Hines-Ike,Brendan,Hines-Ike,Austin FC,Center-back,325000.0,325000.0,2
+Julio Cascante,Julio,Cascante,Austin FC,Center-back,780000.0,853750.0,2
+Oleksandr Svatok,Oleksandr,Svatok,Austin FC,Center-back,500000.0,505000.0,2
+Mateja Djordjević,Mateja,Djordjević,Austin FC,Center-back,337500.0,347500.0,2
+Nicolás Dubersarsky,Nicolás,Dubersarsky,Austin FC,Central Midfield,275000.0,297986.0,2
+Besard Šabović,Besard,Šabović,Austin FC,Central Midfield,550000.0,550000.0,2
+Owen Wolff,Owen,Wolff,Austin FC,Central Midfield,208000.0,221600.0,2
+Daniel Pereira,Daniel,Pereira,Austin FC,Central Midfield,475000.0,514375.0,2
+Ilie Sánchez,Ilie,Sánchez,Austin FC,Defensive Midfield,600000.0,600000.0,2
+Stefan Cleveland,Stefan,Cleveland,Austin FC,Goalkeeper,250000.0,274167.0,2
+Brad Stuver,Brad,Stuver,Austin FC,Goalkeeper,484500.0,507313.0,2
+Damian Las,Damian,Las,Austin FC,Goalkeeper,125000.0,125000.0,2
+Myrto Uzuni,Myrto,Uzuni,Austin FC,Left Wing,1520000.0,2225000.0,2
+CJ Fodrey,CJ,Fodrey,Austin FC,Left Wing,104000.0,108000.0,2
+Robert Taylor,Robert,Taylor,Austin FC,Left Wing,575000.0,633333.0,2
+Guilherme da Trindade Dubas,Guilherme,da Trindade Dubas,Austin FC,Left-back,275000.0,275000.0,2
+Žan Kolmanič,Žan,Kolmanič,Austin FC,Left-back,350000.0,350000.0,2
+Osman Bukari,Osman,Bukari,Austin FC,Right Wing,1500000.0,1500000.0,2
+Jimmy Farkarlun,Jimmy,Farkarlun,Austin FC,Right Wing,80622.0,80622.0,2
+Jáder Obrian,Jáder,Obrian,Austin FC,Right Wing,450000.0,505401.0,2
+Mikkel Desler,Mikkel,Desler,Austin FC,Right-back,550000.0,550000.0,2
+Jon Gallagher,Jon,Gallagher,Austin FC,Right-back,375000.0,375000.0,2
+Riley Thomas,Riley,Thomas,Austin FC,Right-back,80622.0,80622.0,2
+Bryce Duke,Bryce,Duke,CF Montreal,Attacking Midfield,350000.0,431875.0,2
+Olger Escobar,Olger,Escobar,CF Montreal,Attacking Midfield,80622.0,86018.0,2
+Iván Jaime,Iván,Jaime,CF Montreal,Attacking Midfield,1800000.0,1991200.0,2
+Matías Cóccaro,Matías,Cóccaro,CF Montreal,Center Forward,800000.0,888000.0,2
+Sunusi Ibrahim,Sunusi,Ibrahim,CF Montreal,Center Forward,350000.0,410000.0,2
+Owen Graham-Roache,Owen,Graham-Roache,CF Montreal,Center Forward,80622.0,86512.0,2
+Giacomo Vrioni,Giacomo,Vrioni,CF Montreal,Center Forward,2000000.0,2247500.0,2
+Prince Owusu,Prince,Owusu,CF Montreal,Center Forward,900000.0,1007500.0,2
+Fernando Álvarez,Fernando,Álvarez,CF Montreal,Center-back,275000.0,307500.0,2
+Brandan Craig,Brandan,Craig,CF Montreal,Center-back,80622.0,90427.0,2
+Efraín Morales,Efraín,Morales,CF Montreal,Center-back,104000.0,112019.0,2
+Jalen Neal,Jalen,Neal,CF Montreal,Center-back,600000.0,681250.0,3
+Matty Longstaff,Matty,Longstaff,CF Montreal,Central Midfield,312000.0,331869.0,3
+Victor Loturi,Victor,Loturi,CF Montreal,Central Midfield,80622.0,92122.0,3
+Alessandro Biello,Alessandro,Biello,CF Montreal,Central Midfield,80622.0,80622.0,3
+Samuel Piette,Samuel,Piette,CF Montreal,Defensive Midfield,535250.0,561016.0,3
+Jonathan Sirois,Jonathan,Sirois,CF Montreal,Goalkeeper,275000.0,292625.0,3
+Thomas Gillier,Thomas,Gillier,CF Montreal,Goalkeeper,445000.0,487000.0,3
+Sébastian Breza,Sébastian,Breza,CF Montreal,Goalkeeper,104000.0,104000.0,3
+Emil Gazdov,Emil,Gazdov,CF Montreal,Goalkeeper,80622.0,88769.0,3
+Dante Sealy,Dante,Sealy,CF Montreal,Left Wing,104000.0,122022.0,3
+Luca Petrasso,Luca,Petrasso,CF Montreal,Left-back,104000.0,119136.0,3
+Fabian Herbers,Fabian,Herbers,CF Montreal,Right Wing,400000.0,440000.0,3
+Gennadiy Synchuk,Gennadiy,Synchuk,CF Montreal,Right Wing,600000.0,606000.0,3
+Kwadwo Mahala Opoku,Kwadwo Mahala,Opoku,CF Montreal,Right Wing,458333.0,598560.0,3
+Dawid Bugaj,Dawid,Bugaj,CF Montreal,Right-back,240000.0,267600.0,3
+Yuri Guboglo,Yuri,Guboglo,CF Montreal,Right-back,80622.0,86311.0,3
+Bode Hidalgo,Bode,Hidalgo,CF Montreal,Right-back,275000.0,305800.0,3
+Pep Biel,Pep,Biel,Charlotte FC,Attacking Midfield,1300000.0,1540563.0,3
+Idan Toklomati,Idan,Toklomati,Charlotte FC,Center Forward,415000.0,452700.0,3
+Archie Goodwin,Archie,Goodwin,Charlotte FC,Center Forward,300000.0,341187.0,3
+Tim Ream,Tim,Ream,Charlotte FC,Center-back,1000000.0,1127750.0,3
+Adilson Malanda,Adilson,Malanda,Charlotte FC,Center-back,900000.0,900000.0,3
+Jack Neeley,Jack,Neeley,Charlotte FC,Center-back,104000.0,106000.0,3
+Bill Tuiloma,Bill,Tuiloma,Charlotte FC,Center-back,500000.0,524938.0,3
+Andrew Privett,Andrew,Privett,Charlotte FC,Center-back,220000.0,251400.0,3
+Eryk Williamson,Eryk,Williamson,Charlotte FC,Central Midfield,775000.0,775000.0,3
+Brandt Bronico,Brandt,Bronico,Charlotte FC,Central Midfield,350000.0,389000.0,3
+Baye Coulibaly,Baye,Coulibaly,Charlotte FC,Defensive Midfield,240000.0,269500.0,3
+Djibril Diani,Djibril,Diani,Charlotte FC,Defensive Midfield,300000.0,337944.0,3
+Nikola Petković,Nikola,Petković,Charlotte FC,Defensive Midfield,420000.0,466250.0,3
+Ashley Westwood,Ashley,Westwood,Charlotte FC,Defensive Midfield,750000.0,783333.0,3
+David Bingham,David,Bingham,Charlotte FC,Goalkeeper,104000.0,104000.0,3
+Drake Callender,Drake,Callender,Charlotte FC,Goalkeeper,399996.0,455913.0,3
+Nick Holliday,Nick,Holliday,Charlotte FC,Goalkeeper,80622.0,80622.0,3
+Kristijan Kahlina,Kristijan,Kahlina,Charlotte FC,Goalkeeper,750000.0,788750.0,4
+Chituru Odunze,Chituru,Odunze,Charlotte FC,Goalkeeper,104000.0,117508.0,4
+Wilfried Zaha,Wilfried,Zaha,Charlotte FC,Left Wing,2666667.0,2751667.0,4
+Kerwin Vargas,Kerwin,Vargas,Charlotte FC,Left Wing,600000.0,683750.0,4
+Tyger Smalls,Tyger,Smalls,Charlotte FC,Left Wing,80622.0,80622.0,4
+Nimfasha Berchimas,Nimfasha,Berchimas,Charlotte FC,Left Wing,110000.0,124934.0,4
+Mikah Thomas,Mikah,Thomas,Charlotte FC,Left-back,80622.0,81025.0,4
+Harry Toffolo,Harry,Toffolo,Charlotte FC,Left-back,900000.0,1020000.0,4
+Jahlane Forbes,Jahlane,Forbes,Charlotte FC,Left-back,80622.0,80622.0,4
+Souleyman Doumbia,Souleyman,Doumbia,Charlotte FC,Left-back,500000.0,541250.0,4
+Jahkeele Marshall-Rutty,Jahkeele,Marshall-Rutty,Charlotte FC,Right Midfield,375000.0,423125.0,4
+Liel Abada,Liel,Abada,Charlotte FC,Right Wing,2400000.0,2548500.0,4
+Brandon Cambridge,Brandon,Cambridge,Charlotte FC,Right Wing,125000.0,133026.0,4
+Brian Romero,Brian,Romero,Charlotte FC,Right Wing,125000.0,135833.0,4
+Nathan Byrne,Nathan,Byrne,Charlotte FC,Right-back,475000.0,498750.0,4
+Nick Scardina,Nick,Scardina,Charlotte FC,Right-back,104000.0,104000.0,4
+Brian Gutiérrez,Brian,Gutiérrez,Chicago Fire,Attacking Midfield,857955.0,950425.0,4
+Dylan Borso,Dylan,Borso,Chicago Fire,Attacking Midfield,80622.0,88622.0,4
+David Poreba,David,Poreba,Chicago Fire,Attacking Midfield,80622.0,88747.0,4
+Robert Turdean,Robert,Turdean,Chicago Fire,Attacking Midfield,80622.0,113549.0,4
+André Franco,André,Franco,Chicago Fire,Attacking Midfield,650000.0,697083.0,4
+Georgios Koutsias,Georgios,Koutsias,Chicago Fire,Center Forward,470800.0,470800.0,4
+Hugo Cuypers,Hugo,Cuypers,Chicago Fire,Center Forward,3238000.0,3528044.0,4
+Tom Barlow,Tom,Barlow,Chicago Fire,Center Forward,300000.0,330000.0,4
+Dean Boltz,Dean,Boltz,Chicago Fire,Center Forward,80622.0,82622.0,4
+Mauricio Pineda,Mauricio,Pineda,Chicago Fire,Center-back,355012.0,475169.0,4
+Jack Elliott,Jack,Elliott,Chicago Fire,Center-back,914773.0,1008537.0,4
+Christopher Cupps,Christopher,Cupps,Chicago Fire,Center-back,80622.0,83408.0,4
+Omar González,Omar,González,Chicago Fire,Center-back,104000.0,123333.0,4
+Sam Rogers,Sam,Rogers,Chicago Fire,Center-back,120000.0,143000.0,4
+Joel Waterman,Joel,Waterman,Chicago Fire,Center-back,474250.0,555400.0,4
+Rominigue Kouamé,Rominigue,Kouamé,Chicago Fire,Central Midfield,600000.0,693755.0,4
+Sergio Oregel,Sergio,Oregel,Chicago Fire,Central Midfield,113400.0,113400.0,4
+Kellyn Acosta,Kellyn,Acosta,Chicago Fire,Defensive Midfield,1461796.0,1628477.0,4
+Djé D'Avilla,Djé,D'Avilla,Chicago Fire,Defensive Midfield,548004.0,660490.0,5
+Sam Williams,Sam,Williams,Chicago Fire,Defensive Midfield,80622.0,91951.0,5
+Chris Brady,Chris,Brady,Chicago Fire,Goalkeeper,249996.0,348329.0,5
+Bryan Dowd,Bryan,Dowd,Chicago Fire,Goalkeeper,80622.0,80622.0,5
+Jeff Gal,Jeff,Gal,Chicago Fire,Goalkeeper,140000.0,140000.0,5
+Jonathan Bamba,Jonathan,Bamba,Chicago Fire,Left Wing,5000000.0,5581806.0,5
+Andrew Gutman,Andrew,Gutman,Chicago Fire,Left-back,600000.0,600000.0,5
+Chase Gasper,Chase,Gasper,Chicago Fire,Left-back,575000.0,600000.0,5
+Viktor Radojević,Viktor,Radojević,Chicago Fire,Left-back,300000.0,307000.0,5
+Omari Glasgow,Omari,Glasgow,Chicago Fire,Right Midfield,104000.0,117685.0,5
+Maren Haile-Selassie,Maren,Haile-Selassie,Chicago Fire,Right Midfield,388000.0,427500.0,5
+Chris Mueller,Chris,Mueller,Chicago Fire,Right Wing,699996.0,762316.0,5
+Philip Zinckernagel,Philip,Zinckernagel,Chicago Fire,Right Wing,1450750.0,1631290.0,5
+Leonardo Barroso,Leonardo,Barroso,Chicago Fire,Right-back,300000.0,345500.0,5
+Justin Reynolds,Justin,Reynolds,Chicago Fire,Right-back,104000.0,104000.0,5
+Jonathan Dean,Jonathan,Dean,Chicago Fire,Right-back,130000.0,138167.0,5
+Paxten Aaronson,Paxten,Aaronson,Colorado Rapids,Attacking Midfield,2000000.0,2228063.0,5
+Cole Bassett,Cole,Bassett,Colorado Rapids,Attacking Midfield,850000.0,850000.0,5
+Theodore Ku-DiPietro,Theodore,Ku-DiPietro,Colorado Rapids,Attacking Midfield,400000.0,456000.0,5
+Rafael Navarro Leal,Rafael,Navarro Leal,Colorado Rapids,Center Forward,1392000.0,1449600.0,5
+Darren Yapi,Darren,Yapi,Colorado Rapids,Center Forward,104000.0,114833.0,5
+Nate Jones,Nate,Jones,Colorado Rapids,Center-back,80622.0,80622.0,5
+Michael Edwards,Michael,Edwards,Colorado Rapids,Center-back,160000.0,160000.0,5
+Andreas Maxsø,Andreas,Maxsø,Colorado Rapids,Center-back,1200000.0,1392500.0,5
+Ian Murphy,Ian,Murphy,Colorado Rapids,Center-back,400000.0,447500.0,5
+Rob Holding,Rob,Holding,Colorado Rapids,Center-back,1200000.0,1200000.0,5
+Connor Ronan,Connor,Ronan,Colorado Rapids,Central Midfield,490000.0,542400.0,5
+Ali Fadal,Ali,Fadal,Colorado Rapids,Central Midfield,80622.0,80622.0,5
+Wayne Frederick,Wayne,Frederick,Colorado Rapids,Central Midfield,104000.0,104000.0,5
+Oliver Larraz,Oliver,Larraz,Colorado Rapids,Central Midfield,125000.0,130625.0,5
+Daouda Amadou,Daouda,Amadou,Colorado Rapids,Defensive Midfield,80622.0,80622.0,5
+Josh Atencio,Josh,Atencio,Colorado Rapids,Defensive Midfield,350000.0,350000.0,5
+Sam Bassett,Sam,Bassett,Colorado Rapids,Defensive Midfield,80622.0,80622.0,5
+Zack Steffen,Zack,Steffen,Colorado Rapids,Goalkeeper,1000000.0,1000000.0,5
+Adam Beaudry,Adam,Beaudry,Colorado Rapids,Goalkeeper,104000.0,106500.0,6
+Nicolas Hansen,Nicolas,Hansen,Colorado Rapids,Goalkeeper,80622.0,80622.0,6
+Kimani Stewart-Baynes,Kimani,Stewart-Baynes,Colorado Rapids,Left Wing,90000.0,91000.0,6
+Alexis Manyoma,Alexis,Manyoma,Colorado Rapids,Left Wing,535200.0,592950.0,6
+Rafael Santos,Rafael,Santos,Colorado Rapids,Left-back,375000.0,401188.0,6
+Sam Vines,Sam,Vines,Colorado Rapids,Left-back,900000.0,912500.0,6
+Jackson Travis,Jackson,Travis,Colorado Rapids,Left-back,104000.0,106500.0,6
+Bryce Jamison,Bryce,Jamison,Colorado Rapids,Right Wing,104000.0,116466.0,6
+Alex Harris,Alex,Harris,Colorado Rapids,Right Wing,80622.0,82622.0,6
+Calvin Harris,Calvin,Harris,Colorado Rapids,Right Wing,150000.0,152000.0,6
+Reggie Cannon,Reggie,Cannon,Colorado Rapids,Right-back,750000.0,841500.0,6
+Keegan Rosenberry,Keegan,Rosenberry,Colorado Rapids,Right-back,400000.0,400000.0,6
+Diego Rossi,Diego,Rossi,Columbus Crew,Attacking Midfield,2725000.0,3426827.0,6
+Dylan Chambost,Dylan,Chambost,Columbus Crew,Attacking Midfield,450000.0,557219.0,6
+Dániel Gazdag,Dániel,Gazdag,Columbus Crew,Attacking Midfield,2000004.0,2597643.0,6
+Wessam Abou Ali,Wessam,Abou Ali,Columbus Crew,Center Forward,1800000.0,2157375.0,6
+Ibrahim Aliyu,Ibrahim,Aliyu,Columbus Crew,Center Forward,474996.0,526375.0,6
+Jacen Russell-Rowe,Jacen,Russell-Rowe,Columbus Crew,Center Forward,120000.0,130789.0,6
+Yevgen Cheberko,Yevgen,Cheberko,Columbus Crew,Center-back,610000.0,658250.0,6
+Malte Amundsen,Malte,Amundsen,Columbus Crew,Center-back,624996.0,697496.0,6
+Rudy Camacho,Rudy,Camacho,Columbus Crew,Center-back,525000.0,601000.0,6
+Cesar Ruvalcaba,Cesar,Ruvalcaba,Columbus Crew,Center-back,80622.0,80622.0,6
+Taha Habroune,Taha,Habroune,Columbus Crew,Central Midfield,104000.0,116000.0,6
+Cole Mrowka,Cole,Mrowka,Columbus Crew,Central Midfield,80622.0,100630.0,6
+Derrick Jones,Derrick,Jones,Columbus Crew,Central Midfield,350000.0,387500.0,6
+Sean Zawadzki,Sean,Zawadzki,Columbus Crew,Central Midfield,400000.0,446875.0,6
+Darlington Nagbe,Darlington,Nagbe,Columbus Crew,Central Midfield,1425000.0,1565833.0,6
+Amar Sejdić,Amar,Sejdić,Columbus Crew,Defensive Midfield,104000.0,118550.0,6
+Evan Bush,Evan,Bush,Columbus Crew,Goalkeeper,104000.0,104000.0,6
+Nicholas Hagen,Nicholas,Hagen,Columbus Crew,Goalkeeper,104000.0,122600.0,6
+Stanislav Lapkes,Stanislav,Lapkes,Columbus Crew,Goalkeeper,80622.0,99712.0,6
+Abraham Romero,Abraham,Romero,Columbus Crew,Goalkeeper,104000.0,104000.0,6
+Patrick Schulte,Patrick,Schulte,Columbus Crew,Goalkeeper,825000.0,957083.0,6
+Hugo Picard,Hugo,Picard,Columbus Crew,Left Midfield,675000.0,731244.0,6
+Max Arfsten,Max,Arfsten,Columbus Crew,Left Wing,350000.0,389375.0,7
+Lassi Lappalainen,Lassi,Lappalainen,Columbus Crew,Left Wing,325000.0,368750.0,7
+Tristan Brown,Tristan,Brown,Columbus Crew,Left-back,80622.0,84986.0,7
+Mohamed Farsi,Mohamed,Farsi,Columbus Crew,Right Midfield,425000.0,455000.0,7
+Steven Moreira,Steven,Moreira,Columbus Crew,Right-back,820000.0,902000.0,7
+Andrés Herrera,Andrés,Herrera,Columbus Crew,Right-back,650000.0,737158.0,7
+Gabriel Cordeiro Pirani,Gabriel,Cordeiro Pirani,DC United,Attacking Midfield,725000.0,791700.0,7
+Caden Clark,Caden,Clark,DC United,Attacking Midfield,375000.0,407000.0,7
+Jackson Hopkins,Jackson,Hopkins,DC United,Attacking Midfield,104000.0,104286.0,7
+Gavin Turner,Gavin,Turner,DC United,Attacking Midfield,80622.0,102856.0,7
+Dominique Badji,Dominique,Badji,DC United,Center Forward,400000.0,435000.0,7
+Christian Benteke,Christian,Benteke,DC United,Center Forward,4500000.0,4937500.0,7
+Kristian Fletcher,Kristian,Fletcher,DC United,Center Forward,150000.0,169509.0,7
+Jacob Murrell,Jacob,Murrell,DC United,Center Forward,80622.0,80622.0,7
+Lucas Bartlett,Lucas,Bartlett,DC United,Center-back,450000.0,510625.0,7
+Lukas MacNaughton,Lukas,MacNaughton,DC United,Center-back,120000.0,122100.0,7
+Kye Rowles,Kye,Rowles,DC United,Center-back,292500.0,494167.0,7
+Garrison Tubbs,Garrison,Tubbs,DC United,Center-back,104000.0,104000.0,7
+Hosei Kijima,Hosei,Kijima,DC United,Central Midfield,80622.0,80622.0,7
+Brandon Servania,Brandon,Servania,DC United,Central Midfield,104000.0,131056.0,7
+Rida Zouhir,Rida,Zouhir,DC United,Central Midfield,80622.0,95362.0,7
+Boris Enow,Boris,Enow,DC United,Central Midfield,500000.0,613900.0,7
+Matti Peltola,Matti,Peltola,DC United,Defensive Midfield,750000.0,826000.0,7
+Luis Barraza,Luis,Barraza,DC United,Goalkeeper,180000.0,187688.0,7
+Jordan Farr,Jordan,Farr,DC United,Goalkeeper,104000.0,109000.0,7
+Joon-hong Kim,Joon-hong,Kim,DC United,Goalkeeper,354000.0,427000.0,7
+João Gabriel Martins Peglow,João Gabriel,Martins Peglow,DC United,Left Wing,357500.0,608812.0,7
+Randall Leal,Randall,Leal,DC United,Left Wing,1150000.0,1265000.0,7
+Jared Stroud,Jared,Stroud,DC United,Left Wing,350000.0,392500.0,7
+David Schnegg,David,Schnegg,DC United,Left-back,600000.0,706250.0,7
+Hakim Karamoko,Hakim,Karamoko,DC United,Right Wing,80622.0,80622.0,7
+Conner Antley,Conner,Antley,DC United,Right-back,104000.0,105667.0,7
+Derek Dodson,Derek,Dodson,DC United,Right-back,104000.0,110250.0,7
+Aarón Herrera,Aarón,Herrera,DC United,Right-back,825000.0,920220.0,7
+Yuya Kubo,Yuya,Kubo,FC Cincinnati,Attacking Midfield,750000.0,821667.0,8
+Gerardo Valenzuela,Gerardo,Valenzuela,FC Cincinnati,Attacking Midfield,104000.0,121542.0,8
+Evander da Silva Ferreira,Evander,da Silva Ferreira,FC Cincinnati,Attacking Midfield,3200000.0,4736411.0,8
+Kévin Denkey,Kévin,Denkey,FC Cincinnati,Center Forward,3800000.0,3810000.0,8
+Ștefan Chirilă,Ștefan,Chirilă,FC Cincinnati,Center Forward,80622.0,95402.0,8
+Ayoub Jabbari,Ayoub,Jabbari,FC Cincinnati,Center Forward,300000.0,354800.0,8
+Kei Kamara,Kei,Kamara,FC Cincinnati,Center Forward,104000.0,119000.0,8
+Kenji Mboma Dem,Kenji,Mboma Dem,FC Cincinnati,Center Forward,80622.0,80622.0,8
+Brenner Souza da Silva,Brenner,Souza da Silva,FC Cincinnati,Center Forward,119259.0,280120.0,8
+Gilberto Flores,Gilberto,Flores,FC Cincinnati,Center-back,364992.0,411664.0,8
+Teenage Hadebe,Teenage,Hadebe,FC Cincinnati,Center-back,960000.0,1110000.0,8
+Nick Hagglund,Nick,Hagglund,FC Cincinnati,Center-back,250000.0,266667.0,8
+Matt Miazga,Matt,Miazga,FC Cincinnati,Center-back,1575000.0,1575000.0,8
+Miles Robinson,Miles,Robinson,FC Cincinnati,Center-back,1503411.0,1650171.0,8
+Tah Anunga,Tah,Anunga,FC Cincinnati,Central Midfield,104000.0,116500.0,8
+Pavel Bucha,Pavel,Bucha,FC Cincinnati,Central Midfield,474996.0,523778.0,8
+Samuel Gidi,Samuel,Gidi,FC Cincinnati,Central Midfield,540000.0,611050.0,8
+Stiven Jimenez,Stiven,Jimenez,FC Cincinnati,Central Midfield,104000.0,104000.0,8
+Obinna Nwobodo,Obinna,Nwobodo,FC Cincinnati,Defensive Midfield,982350.0,1241250.0,8
+Alec Kann,Alec,Kann,FC Cincinnati,Goalkeeper,192500.0,192500.0,8
+Evan Louro,Evan,Louro,FC Cincinnati,Goalkeeper,104000.0,109000.0,8
+Paul Walters,Paul,Walters,FC Cincinnati,Goalkeeper,104000.0,111967.0,8
+Roman Celentano,Roman,Celentano,FC Cincinnati,Goalkeeper,425000.0,474000.0,8
+Álvaro Barreal,Álvaro,Barreal,FC Cincinnati,Left Wing,755000.0,917238.0,8
+Lukas Engel,Lukas,Engel,FC Cincinnati,Left-back,750000.0,825781.0,8
+Brad Smith,Brad,Smith,FC Cincinnati,Left-back,104000.0,114000.0,8
+Ender Echenique,Ender,Echenique,FC Cincinnati,Right Wing,324000.0,414180.0,8
+Dominik Marczuk,Dominik,Marczuk,FC Cincinnati,Right Wing,660000.0,735500.0,8
+Luca Orellano,Luca,Orellano,FC Cincinnati,Right Wing,600000.0,943950.0,8
+Alvas Powell,Alvas,Powell,FC Cincinnati,Right-back,275000.0,319500.0,8
+Tsiki Ntsabeleng,Tsiki,Ntsabeleng,FC Dallas,Attacking Midfield,200000.0,227000.0,8
+Paxton Pomykal,Paxton,Pomykal,FC Dallas,Attacking Midfield,1050000.0,1158000.0,8
+Logan Farrington,Logan,Farrington,FC Dallas,Center Forward,104000.0,141493.0,8
+Petar Musa,Petar,Musa,FC Dallas,Center Forward,2250000.0,2680000.0,8
+Diego Pepi,Diego,Pepi,FC Dallas,Center Forward,80622.0,80622.0,9
+Sebastien Ibeagha,Sebastien,Ibeagha,FC Dallas,Center-back,675000.0,738625.0,9
+Álvaro Augusto,Álvaro,Augusto,FC Dallas,Center-back,80622.0,92740.0,9
+Lalas Abubakar,Lalas,Abubakar,FC Dallas,Center-back,410000.0,445000.0,9
+Osaze Urhoghide,Osaze,Urhoghide,FC Dallas,Center-back,580000.0,643982.0,9
+Diego García,Diego,García,FC Dallas,Central Midfield,80622.0,94263.0,9
+Alejandro Urzua,Alejandro,Urzua,FC Dallas,Central Midfield,80622.0,80622.0,9
+Tomas Pondeca,Tomas,Pondeca,FC Dallas,Central Midfield,80622.0,80622.0,9
+Ramiro Moschen Benetti,Ramiro,Moschen Benetti,FC Dallas,Central Midfield,500000.0,500000.0,9
+Christian Cappis,Christian,Cappis,FC Dallas,Central Midfield,242000.0,242000.0,9
+Sebastian Lletget,Sebastian,Lletget,FC Dallas,Central Midfield,800000.0,891250.0,9
+Carl Sainté,Carl,Sainté,FC Dallas,Defensive Midfield,80622.0,80622.0,9
+Kaick da Silva Ferreira,Kaick,da Silva Ferreira,FC Dallas,Defensive Midfield,150000.0,201900.0,9
+Patrickson Delgado,Patrickson,Delgado,FC Dallas,Defensive Midfield,234000.0,260280.0,9
+Michael Collodi,Michael,Collodi,FC Dallas,Goalkeeper,104000.0,116425.0,9
+Jacob Jackson,Jacob,Jackson,FC Dallas,Goalkeeper,104000.0,104000.0,9
+Maarten Paes,Maarten,Paes,FC Dallas,Goalkeeper,450000.0,522000.0,9
+Enes Sali,Enes,Sali,FC Dallas,Left Wing,325000.0,370000.0,9
+Tarik Scott,Tarik,Scott,FC Dallas,Left Wing,140000.0,155942.0,9
+Nolan Norris,Nolan,Norris,FC Dallas,Left-back,125000.0,143642.0,9
+Joshua Torquato,Joshua,Torquato,FC Dallas,Left-back,80622.0,88622.0,9
+Louicius Deedson,Louicius,Deedson,FC Dallas,Right Wing,280000.0,330319.0,9
+Daniel Baran,Daniel,Baran,FC Dallas,Right Wing,80622.0,94838.0,9
+Pedro Henrique Fonseca de Araújo Martins,Pedro Henrique,Fonseca de Araújo Martins,FC Dallas,Right Wing,104000.0,104000.0,9
+Anderson Julio,Anderson,Julio,FC Dallas,Right Wing,750000.0,820000.0,9
+Bernard Kamungo,Bernard,Kamungo,FC Dallas,Right Wing,225000.0,256000.0,9
+Anthony Ramírez,Anthony,Ramírez,FC Dallas,Right Wing,80622.0,80622.0,9
+Sam Sarver,Sam,Sarver,FC Dallas,Right Wing,80622.0,80622.0,9
+Geovane de Jesus Rocha,Geovane,de Jesus Rocha,FC Dallas,Right-back,350000.0,397000.0,9
+Herbert Endeley,Herbert,Endeley,FC Dallas,Right-back,104000.0,104000.0,9
+Malachi Molina,Malachi,Molina,FC Dallas,Right-back,80622.0,93338.0,9
+Enzo Newman,Enzo,Newman,FC Dallas,Right-back,80622.0,80622.0,9
+Shaq Moore,Shaq,Moore,FC Dallas,Right-back,700000.0,770000.0,9
+Sebastian Kowalczyk,Sebastian,Kowalczyk,Houston Dynamo,Attacking Midfield,525000.0,594618.0,9
+Ondrej Lingr,Ondrej,Lingr,Houston Dynamo,Attacking Midfield,800004.0,888082.0,10
+Amine Bassi,Amine,Bassi,Houston Dynamo,Attacking Midfield,700000.0,700000.0,10
+Toyosi Olusanya,Toyosi,Olusanya,Houston Dynamo,Center Forward,318000.0,363219.0,10
+Stephen Annor Gyamfi,Stephen Annor,Gyamfi,Houston Dynamo,Center Forward,90000.0,103750.0,10
+Sergio Santos,Sergio,Santos,Houston Dynamo,Center Forward,825000.0,940625.0,10
+Gabriel Segal,Gabriel,Segal,Houston Dynamo,Center Forward,104000.0,104000.0,10
+Ezequiel Ponce,Ezequiel,Ponce,Houston Dynamo,Center Forward,2590000.0,2852200.0,10
+Femi Awodesu,Femi,Awodesu,Houston Dynamo,Center-back,80622.0,89089.0,10
+Antônio Carlos Cunha Capocasali Junior,Antônio Carlos,Cunha Capocasali Junior,Houston Dynamo,Center-back,699996.0,782672.0,10
+Felipe de Andrade Vieira,Felipe,de Andrade Vieira,Houston Dynamo,Center-back,180000.0,207500.0,10
+Daniel Steres,Daniel,Steres,Houston Dynamo,Center-back,300000.0,323438.0,10
+Erik Sviatchenko,Erik,Sviatchenko,Houston Dynamo,Center-back,750000.0,825000.0,10
+Ethan Bartlow,Ethan,Bartlow,Houston Dynamo,Center-back,275000.0,275000.0,10
+Pablo Ortiz,Pablo,Ortiz,Houston Dynamo,Center-back,400000.0,443400.0,10
+Damion Lowe,Damion,Lowe,Houston Dynamo,Center-back,200000.0,233333.0,10
+Ocimar de Almeida Júnior,Ocimar,de Almeida Júnior,Houston Dynamo,Central Midfield,104000.0,123533.0,10
+Érik Dueñas,Érik,Dueñas,Houston Dynamo,Central Midfield,150000.0,170625.0,10
+Jack McGlynn,Jack,McGlynn,Houston Dynamo,Central Midfield,265000.0,399320.0,10
+Sebastián Rodríguez,Sebastián,Rodríguez,Houston Dynamo,Central Midfield,80622.0,89272.0,10
+Brooklyn Raines,Brooklyn,Raines,Houston Dynamo,Central Midfield,125000.0,143063.0,10
+Jefferson Valverde,Jefferson,Valverde,Houston Dynamo,Defensive Midfield,249996.0,291657.0,10
+José Artur de Lima Júnior,José Artur,de Lima Júnior,Houston Dynamo,Defensive Midfield,810000.0,893375.0,10
+Diadié Samassékou,Diadié,Samassékou,Houston Dynamo,Defensive Midfield,714996.0,771871.0,10
+Andrew Tarbell,Andrew,Tarbell,Houston Dynamo,Goalkeeper,400000.0,430000.0,10
+Blake Gillingham,Blake,Gillingham,Houston Dynamo,Goalkeeper,80622.0,80622.0,10
+Jimmy Maurer,Jimmy,Maurer,Houston Dynamo,Goalkeeper,200000.0,200000.0,10
+Jonathan Bond,Jonathan,Bond,Houston Dynamo,Goalkeeper,400000.0,459704.0,10
+Nelson Quiñónes,Nelson,Quiñónes,Houston Dynamo,Left Wing,252000.0,272894.0,10
+Lawrence Ennali,Lawrence,Ennali,Houston Dynamo,Left Wing,475000.0,549250.0,10
+Kieran Sargeant,Kieran,Sargeant,Houston Dynamo,Left-back,104000.0,106193.0,10
+Duane Holmes,Duane,Holmes,Houston Dynamo,Right Midfield,300000.0,378000.0,10
+Exon Arzú,Exon,Arzú,Houston Dynamo,Right Wing,104000.0,108598.0,10
+Franco Escobar,Franco,Escobar,Houston Dynamo,Right-back,550000.0,599167.0,10
+Michael Halliday,Michael,Halliday,Houston Dynamo,Right-back,250000.0,277500.0,10
+Griffin Dorsey,Griffin,Dorsey,Houston Dynamo,Right-back,590000.0,696333.0,11
+Baltasar Rodríguez,Baltasar,Rodríguez,Inter Miami,Attacking Midfield,440000.0,440000.0,11
+Luis Suárez,Luis,Suárez,Inter Miami,Center Forward,1500000.0,1500000.0,11
+Allen Obando,Allen,Obando,Inter Miami,Center Forward,500000.0,620833.0,11
+Tomás Avilés,Tomás,Avilés,Inter Miami,Center-back,439992.0,467492.0,11
+Maximiliano Falcón,Maximiliano,Falcón,Inter Miami,Center-back,450000.0,524250.0,11
+Ian Fray,Ian,Fray,Inter Miami,Center-back,150000.0,150000.0,11
+Tyler Hall,Tyler,Hall,Inter Miami,Center-back,104000.0,104000.0,11
+Gonzalo Luján,Gonzalo,Luján,Inter Miami,Center-back,526500.0,818250.0,11
+Ryan Sailor,Ryan,Sailor,Inter Miami,Center-back,104000.0,104000.0,11
+Benja Cremaschi,Benja,Cremaschi,Inter Miami,Central Midfield,400000.0,502500.0,11
+Rodrigo De Paul,Rodrigo,De Paul,Inter Miami,Central Midfield,1500000.0,3619320.0,11
+Santiago Morales,Santiago,Morales,Inter Miami,Central Midfield,104000.0,112333.0,11
+Telasco Segovia,Telasco,Segovia,Inter Miami,Central Midfield,300000.0,335000.0,11
+Yannick Bright,Yannick,Bright,Inter Miami,Defensive Midfield,80622.0,83647.0,11
+Sergio Busquets,Sergio,Busquets,Inter Miami,Defensive Midfield,8499996.0,8774996.0,11
+David Ruíz,David,Ruíz,Inter Miami,Defensive Midfield,104000.0,135887.0,11
+Rocco Ríos Novo,Rocco,Ríos Novo,Inter Miami,Goalkeeper,104000.0,122866.0,11
+Óscar Ustari,Óscar,Ustari,Inter Miami,Goalkeeper,696000.0,744000.0,11
+William Yarbrough,William,Yarbrough,Inter Miami,Goalkeeper,150000.0,150000.0,11
+Fafà Picault,Fafà,Picault,Inter Miami,Left Wing,600000.0,642000.0,11
+Jordi Alba,Jordi,Alba,Inter Miami,Left-back,6000000.0,6000000.0,11
+Noah Allen,Noah,Allen,Inter Miami,Left-back,125000.0,184653.0,11
+Tadeo Allende,Tadeo,Allende,Inter Miami,Right Wing,1000000.0,1000000.0,11
+Lionel Messi,Lionel,Messi,Inter Miami,Right Wing,12000000.0,20446667.0,11
+Mateo Silvetti,Mateo,Silvetti,Inter Miami,Right Wing,490000.0,547078.0,11
+Israel Boatwright,Israel,Boatwright,Inter Miami,Right-back,104000.0,106000.0,11
+Marcelo Weigandt,Marcelo,Weigandt,Inter Miami,Right-back,500000.0,734708.0,11
+Marco Reus,Marco,Reus,LA Galaxy,Attacking Midfield,880000.0,1136667.0,11
+Rubén Ramos,Rubén,Ramos,LA Galaxy,Attacking Midfield,80622.0,80622.0,11
+Miguel Berry,Miguel,Berry,LA Galaxy,Center Forward,225000.0,231667.0,11
+Christian Ramirez,Christian,Ramirez,LA Galaxy,Center Forward,525000.0,570833.0,11
+Matheus Nascimento de Paula,Matheus,Nascimento de Paula,LA Galaxy,Center Forward,500000.0,571250.0,11
+Ascel Essengue,Ascel,Essengue,LA Galaxy,Center-back,80622.0,80622.0,11
+Mathias Jørgensen,Mathias,Jørgensen,LA Galaxy,Center-back,600000.0,600000.0,12
+Chris Rindov,Chris,Rindov,LA Galaxy,Center-back,80622.0,89372.0,12
+Maya Yoshida,Maya,Yoshida,LA Galaxy,Center-back,455000.0,526281.0,12
+Eriq Zavaleta,Eriq,Zavaleta,LA Galaxy,Center-back,194000.0,198311.0,12
+Carlos Garcés,Carlos,Garcés,LA Galaxy,Center-back,429999.96,468000.0,12
+Isaiah Parente,Isaiah,Parente,LA Galaxy,Central Midfield,104000.0,104000.0,12
+Ricard Puig Martí,Ricard,Puig Martí,LA Galaxy,Central Midfield,5125000.0,5779688.0,12
+Elijah Wynder,Elijah,Wynder,LA Galaxy,Central Midfield,150000.0,175333.0,12
+Lucas Sanabria,Lucas,Sanabria,LA Galaxy,Defensive Midfield,592000.0,694800.0,12
+Edwin Cerrillo,Edwin,Cerrillo,LA Galaxy,Defensive Midfield,525000.0,537500.0,12
+Tucker Lepley,Tucker,Lepley,LA Galaxy,Defensive Midfield,80622.0,82308.0,12
+JT Marcinkowski,JT,Marcinkowski,LA Galaxy,Goalkeeper,250000.0,250000.0,12
+Brady Scott,Brady,Scott,LA Galaxy,Goalkeeper,104000.0,104000.0,12
+Novak Mićović,Novak,Mićović,LA Galaxy,Goalkeeper,175000.0,175000.0,12
+Gino Vivi,Gino,Vivi,LA Galaxy,Left Wing,104000.0,104000.0,12
+Diego Fagúndez,Diego,Fagúndez,LA Galaxy,Left Wing,1250000.0,1310000.0,12
+Julián Aude,Julián,Aude,LA Galaxy,Left-back,350000.0,360000.0,12
+John Nelson,John,Nelson,LA Galaxy,Left-back,275000.0,291667.0,12
+Joseph Paintsil,Joseph,Paintsil,LA Galaxy,Right Wing,3136000.0,4182000.0,12
+Gabriel Fortes Chaves,Gabriel,Fortes Chaves,LA Galaxy,Right Wing,1680000.0,2459000.0,12
+Mauricio Cuevas,Mauricio,Cuevas,LA Galaxy,Right-back,150000.0,168500.0,12
+Harbor Miller,Harbor,Miller,LA Galaxy,Right-back,80622.0,80622.0,12
+Miki Yamane,Miki,Yamane,LA Galaxy,Right-back,778000.0,844667.0,12
+Andrew Moran,Andrew,Moran,LAFC,Attacking Midfield,666667.0,691111.0,12
+Nathan Ordaz,Nathan,Ordaz,LAFC,Center Forward,146500.0,149000.0,12
+Jeremy Ebobisse,Jeremy,Ebobisse,LAFC,Center Forward,680000.0,680000.0,12
+Aaron Long,Aaron,Long,LAFC,Center-back,445000.0,1050000.0,12
+Lorenzo Dellavalle,Lorenzo,Dellavalle,LAFC,Center-back,104000.0,107750.0,12
+Kenny Nielsen,Kenny,Nielsen,LAFC,Center-back,80622.0,80622.0,12
+Ryan Porteous,Ryan,Porteous,LAFC,Center-back,720000.0,755260.0,12
+Eddie Segura,Eddie,Segura,LAFC,Center-back,577500.0,577500.0,12
+Nkosi Tafari Burgess,Nkosi Tafari,Burgess,LAFC,Center-back,374500.0,374500.0,12
+Mathieu Choinière,Mathieu,Choinière,LAFC,Central Midfield,698780.0,698780.0,12
+Frankie Amaya,Frankie,Amaya,LAFC,Central Midfield,574000.0,574000.0,12
+Mark Delgado,Mark,Delgado,LAFC,Central Midfield,1000000.0,1000000.0,13
+Odin Holm,Odin,Holm,LAFC,Central Midfield,660000.0,660000.0,13
+Jude Terry,Jude,Terry,LAFC,Central Midfield,80622.0,117020.0,13
+Timothy Tillman,Timothy,Tillman,LAFC,Central Midfield,790000.0,846400.0,13
+Igor Jesus Lima,Igor,Jesus Lima,LAFC,Defensive Midfield,550000.0,616684.0,13
+Adam Saldaña,Adam,Saldaña,LAFC,Defensive Midfield,80622.0,80622.0,13
+Jailson Marques Siqueira,Jailson,Marques Siqueira,LAFC,Defensive Midfield,1200000.0,1317444.0,13
+Hugo Lloris,Hugo,Lloris,LAFC,Goalkeeper,700000.0,700000.0,13
+Thomas Hasal,Thomas,Hasal,LAFC,Goalkeeper,104000.0,114133.0,13
+David Ochoa,David,Ochoa,LAFC,Goalkeeper,104000.0,112333.0,13
+Ryan Raposo,Ryan,Raposo,LAFC,Left Midfield,180000.0,180000.0,13
+Heung-min Son,Heung-min,Son,LAFC,Left Wing,10368750.0,11152852.0,13
+Denis Bouanga,Denis,Bouanga,LAFC,Left Wing,3020000.0,3709500.0,13
+Artem Smolyakov,Artem,Smolyakov,LAFC,Left-back,550000.0,613297.0,13
+Ryan Hollingshead,Ryan,Hollingshead,LAFC,Left-back,642500.0,642500.0,13
+Yaw Yeboah,Yaw,Yeboah,LAFC,Right Wing,550000.0,550000.0,13
+David Martínez,David,Martínez,LAFC,Right Wing,525000.0,525000.0,13
+Adrian Wibowo,Adrian,Wibowo,LAFC,Right Wing,80622.0,80622.0,13
+Alexandru Băluță,Alexandru,Băluță,LAFC,Right Wing,720000.0,768900.0,13
+Sergi Palencia,Sergi,Palencia,LAFC,Right-back,549996.0,569996.0,13
+Dominik Fitz,Dominik,Fitz,Minnesota United,Attacking Midfield,850000.0,853000.0,13
+Alexis Fariña,Alexis,Fariña,Minnesota United,Attacking Midfield,104000.0,172500.0,13
+Jordan Adebayo-Smith,Jordan,Adebayo-Smith,Minnesota United,Center Forward,104000.0,121220.0,13
+Mamadou Dieng,Mamadou,Dieng,Minnesota United,Center Forward,80622.0,83769.0,13
+Kelvin Yeboah,Kelvin,Yeboah,Minnesota United,Center Forward,1275000.0,1477200.0,13
+Morris Duggan,Morris,Duggan,Minnesota United,Center-back,80622.0,80622.0,13
+Nicolás Romero,Nicolás,Romero,Minnesota United,Center-back,420000.0,457500.0,13
+Kipp Keller,Kipp,Keller,Minnesota United,Center-back,104000.0,104000.0,13
+Jefferson Díaz,Jefferson,Díaz,Minnesota United,Center-back,380000.0,380000.0,13
+Michael Boxall,Michael,Boxall,Minnesota United,Center-back,700000.0,827500.0,13
+Alejandro Bran,Alejandro,Bran,Minnesota United,Central Midfield,104000.0,104000.0,13
+Ho-yeon Jung,Ho-yeon,Jung,Minnesota United,Central Midfield,131000.0,168039.0,13
+Robin Lod,Robin,Lod,Minnesota United,Central Midfield,1550000.0,1689375.0,13
+Owen Gene,Owen,Gene,Minnesota United,Central Midfield,400000.0,430100.0,13
+Joaquín Pereyra,Joaquín,Pereyra,Minnesota United,Central Midfield,655000.0,844000.0,14
+Hassani Dotson,Hassani,Dotson,Minnesota United,Central Midfield,625000.0,682500.0,14
+Nectarios Triantis,Nectarios,Triantis,Minnesota United,Central Midfield,660000.0,722665.0,14
+Carlos Harvey,Carlos,Harvey,Minnesota United,Defensive Midfield,104000.0,113627.0,14
+Wil Trapp,Wil,Trapp,Minnesota United,Defensive Midfield,500000.0,552500.0,14
+Wessel Speel,Wessel,Speel,Minnesota United,Goalkeeper,80622.0,80622.0,14
+Alec Smir,Alec,Smir,Minnesota United,Goalkeeper,104000.0,104000.0,14
+Dayne St. Clair,Dayne,St. Clair,Minnesota United,Goalkeeper,610000.0,631875.0,14
+Samuel Shashoua,Samuel,Shashoua,Minnesota United,Left Wing,104000.0,104833.0,14
+Loïc Mesanvi,Loïc,Mesanvi,Minnesota United,Left Wing,80622.0,83613.0,14
+Kenyel Michel,Kenyel,Michel,Minnesota United,Left Wing,104000.0,104000.0,14
+Kieran Chandler,Kieran,Chandler,Minnesota United,Left-back,80622.0,80622.0,14
+Anthony Markanich Jr.,Anthony,Markanich Jr.,Minnesota United,Left-back,104000.0,104000.0,14
+Joseph Rosales,Joseph,Rosales,Minnesota United,Left-back,535000.0,579702.0,14
+Julian Gressel,Julian,Gressel,Minnesota United,Right Midfield,1146672.0,1146672.0,14
+Darius Randell,Darius,Randell,Minnesota United,Right Wing,80622.0,91016.0,14
+Bongokuhle Hlongwane,Bongokuhle,Hlongwane,Minnesota United,Right Wing,1000000.0,1142500.0,14
+Matus Kmet,Matus,Kmet,Minnesota United,Right-back,195000.0,212469.0,14
+D.J. Taylor,D.J.,Taylor,Minnesota United,Right-back,183500.0,213617.0,14
+Gyasi Zardes,Gyasi,Zardes,MLS Pool,Center Forward,1200000.0,1200000.0,14
+Maximiliano Urruti,Maximiliano,Urruti,MLS Pool,Center Forward,104000.0,104000.0,14
+Missael Rodríguez,Missael,Rodríguez,MLS Pool,Center Forward,113400.0,113400.0,14
+Axel Kei,Axel,Kei,MLS Pool,Center Forward,140000.0,156000.0,14
+Dany Rosero,Dany,Rosero,MLS Pool,Center-back,530000.0,530000.0,14
+Joakim Nilsson,Joakim,Nilsson,MLS Pool,Center-back,1187250.0,1255750.0,14
+Sean Davis,Sean,Davis,MLS Pool,Central Midfield,925000.0,1039000.0,14
+Aljaž Ivačič,Aljaž,Ivačič,MLS Pool,Goalkeeper,540000.0,625000.0,14
+Elliot Panicco,Elliot,Panicco,MLS Pool,Goalkeeper,230000.0,230000.0,14
+Bret Halsey,Bret,Halsey,MLS Pool,Right-back,104000.0,104000.0,14
+Hany Mukhtar,Hany,Mukhtar,Nashville SC,Attacking Midfield,3900000.0,5311667.0,14
+Woobens Pacius,Woobens,Pacius,Nashville SC,Center Forward,80622.0,80622.0,14
+Teal Bunbury,Teal,Bunbury,Nashville SC,Center Forward,250000.0,285000.0,14
+Maximus Ekk,Maximus,Ekk,Nashville SC,Center Forward,80622.0,80622.0,14
+Adem Sipić,Adem,Sipić,Nashville SC,Center Forward,80622.0,109448.0,14
+Sam Surridge,Sam,Surridge,Nashville SC,Center Forward,2775000.04,3208139.0,15
+Jeison Palacios,Jeison,Palacios,Nashville SC,Center-back,350000.0,526667.0,15
+Christopher Applewhite,Christopher,Applewhite,Nashville SC,Center-back,80622.0,90067.0,15
+Josh Bauer,Josh,Bauer,Nashville SC,Center-back,180000.0,203667.0,15
+Jack Maher,Jack,Maher,Nashville SC,Center-back,800000.0,895467.0,15
+Wyatt Meyer,Wyatt,Meyer,Nashville SC,Center-back,80622.0,80622.0,15
+Walker Zimmerman,Walker,Zimmerman,Nashville SC,Center-back,3200000.0,3456979.0,15
+Bryan Acosta,Bryan,Acosta,Nashville SC,Central Midfield,175000.0,196250.0,15
+Patrick Yazbek,Patrick,Yazbek,Nashville SC,Central Midfield,415000.0,531013.0,15
+Isaiah Jones,Isaiah,Jones,Nashville SC,Central Midfield,80622.0,84622.0,15
+Edvard Tagseth,Edvard,Tagseth,Nashville SC,Central Midfield,450000.0,487667.0,15
+Gastón Brugman,Gastón,Brugman,Nashville SC,Defensive Midfield,1200000.0,1409000.0,15
+Matthew Corcoran,Matthew,Corcoran,Nashville SC,Defensive Midfield,80622.0,102890.0,15
+Brian Schwake,Brian,Schwake,Nashville SC,Goalkeeper,104000.0,120800.0,15
+Xavier Valdez,Xavier,Valdez,Nashville SC,Goalkeeper,80622.0,90622.0,15
+Joe Willis,Joe,Willis,Nashville SC,Goalkeeper,600000.0,658333.0,15
+Tyler Boyd,Tyler,Boyd,Nashville SC,Left Wing,1100000.0,1105000.0,15
+Jonathan Pérez,Jonathan,Pérez,Nashville SC,Left Wing,400000.0,470956.0,15
+Jacob Shaffelburg,Jacob,Shaffelburg,Nashville SC,Left Wing,425000.0,470000.0,15
+Jordan Knight,Jordan,Knight,Nashville SC,Left-back,80622.0,86455.0,15
+Daniel Lovitz,Daniel,Lovitz,Nashville SC,Left-back,525000.0,542500.0,15
+Tate Schmitt,Tate,Schmitt,Nashville SC,Left-back,104000.0,104000.0,15
+Taylor Washington,Taylor,Washington,Nashville SC,Left-back,104000.0,104000.0,15
+Ahmed Qasem,Ahmed,Qasem,Nashville SC,Right Wing,650000.0,650000.0,15
+Alex Muyl,Alex,Muyl,Nashville SC,Right Wing,535000.0,535000.0,15
+Andy Nájar,Andy,Nájar,Nashville SC,Right-back,250000.0,280000.0,15
+Julian Gaines,Julian,Gaines,Nashville SC,Right-back,80622.0,80622.0,15
+Carles Gil,Carles,Gil,New England Revolutio,Attacking Midfield,4250000.0,4702083.0,15
+Allan Oyirwoth,Allan,Oyirwoth,New England Revolutio,Attacking Midfield,104000.0,120000.0,15
+Ignatius Ganago,Ignatius,Ganago,New England Revolutio,Center Forward,1300000.0,1300000.0,15
+Leonardo Campana,Leonardo,Campana,New England Revolutio,Center Forward,1250000.0,1372333.0,15
+Dor Turgeman,Dor,Turgeman,New England Revolutio,Center Forward,740000.0,740000.0,15
+Tanner Beason,Tanner,Beason,New England Revolutio,Center-back,325000.0,325000.0,15
+Andrew Farrell,Andrew,Farrell,New England Revolutio,Center-back,175000.0,175000.0,15
+Keegan Hughes,Keegan,Hughes,New England Revolutio,Center-back,104000.0,104000.0,16
+Eric Klein,Eric,Klein,New England Revolutio,Center-back,80622.0,86899.0,16
+Santiago Suárez,Santiago,Suárez,New England Revolutio,Center-back,104000.0,117222.0,16
+Mamadou Fofana,Mamadou,Fofana,New England Revolutio,Center-back,500000.0,616250.0,16
+Brayan Ceballos,Brayan,Ceballos,New England Revolutio,Center-back,725000.0,805625.0,16
+Wyatt Omsberg,Wyatt,Omsberg,New England Revolutio,Center-back,125000.0,137500.0,16
+Jack Panayotou,Jack,Panayotou,New England Revolutio,Central Midfield,117500.0,119500.0,16
+Alhassan Yusuf,Alhassan,Yusuf,New England Revolutio,Central Midfield,850000.0,945311.0,16
+Jackson Yueill,Jackson,Yueill,New England Revolutio,Central Midfield,1086750.0,1086750.0,16
+Matt Polster,Matt,Polster,New England Revolutio,Defensive Midfield,625000.0,683333.0,16
+Alex Bono,Alex,Bono,New England Revolutio,Goalkeeper,250000.0,262500.0,16
+Donovan Parisian,Donovan,Parisian,New England Revolutio,Goalkeeper,80622.0,80622.0,16
+Matt Turner,Matt,Turner,New England Revolutio,Goalkeeper,1776136.0,1942886.0,16
+Tomás Chancalay,Tomás,Chancalay,New England Revolutio,Left Wing,1000000.0,1060000.0,16
+Peyton Miller,Peyton,Miller,New England Revolutio,Left-back,104000.0,106000.0,16
+Will Sands,Will,Sands,New England Revolutio,Left-back,275000.0,283333.0,16
+Malcolm Fry,Malcolm,Fry,New England Revolutio,Right Wing,90000.0,95560.0,16
+Luca Langoni,Luca,Langoni,New England Revolutio,Right Wing,660000.0,732283.0,16
+Damario McIntosh,Damario,McIntosh,New England Revolutio,Right-back,80622.0,89571.0,16
+Brandon Bye,Brandon,Bye,New England Revolutio,Right-back,425000.0,443813.0,16
+Ilay Feingold,Ilay,Feingold,New England Revolutio,Right-back,575000.0,575000.0,16
+Maxi Moralez,Maxi,Moralez,New York City FC,Attacking Midfield,480000.0,500000.0,16
+Nicolás Fernández Mercau,Nicolás,Fernández Mercau,New York City FC,Attacking Midfield,3650000.0,3650000.0,16
+Jovan Mijatović,Jovan,Mijatović,New York City FC,Center Forward,650000.0,687500.0,16
+Alonso Martínez,Alonso,Martínez,New York City FC,Center Forward,700000.0,800333.0,16
+Seymour Reid,Seymour,Reid,New York City FC,Center Forward,80622.0,95437.0,16
+Zidane Yáñez,Zidane,Yáñez,New York City FC,Center Forward,80622.0,84789.0,16
+Prince Amponsah,Prince,Amponsah,New York City FC,Center-back,80622.0,80622.0,16
+Max Murray,Max,Murray,New York City FC,Center-back,80622.0,82470.0,16
+Strahinja Tanasijević,Strahinja,Tanasijević,New York City FC,Center-back,270000.0,338750.0,16
+Thiago Martins,Thiago,Martins,New York City FC,Center-back,1700000.0,2162000.0,16
+Raul Gustavo Pereira Bicalho,Raul Gustavo,Pereira Bicalho,New York City FC,Center-back,720000.0,812960.0,16
+Jacob Arroyave,Jacob,Arroyave,New York City FC,Central Midfield,80622.0,93620.0,16
+Máximo Carrizo,Máximo,Carrizo,New York City FC,Central Midfield,104000.0,137523.0,16
+Jonathan Shore,Jonathan,Shore,New York City FC,Central Midfield,104000.0,116500.0,17
+Justin Haak,Justin,Haak,New York City FC,Central Midfield,225003.96,265833.0,17
+James Sands,James,Sands,New York City FC,Defensive Midfield,1250000.0,1318750.0,17
+Aiden O'Neill,Aiden,O'Neill,New York City FC,Defensive Midfield,540000.0,570938.0,17
+Keaton Parks,Keaton,Parks,New York City FC,Defensive Midfield,400000.0,530000.0,17
+Andrés Perea,Andrés,Perea,New York City FC,Defensive Midfield,660000.0,726500.0,17
+Matt Freese,Matt,Freese,New York City FC,Goalkeeper,400000.0,491667.0,17
+Alex Rando,Alex,Rando,New York City FC,Goalkeeper,80622.0,80622.0,17
+Greg Ranjitsingh,Greg,Ranjitsingh,New York City FC,Goalkeeper,104000.0,104000.0,17
+Tomás Romero,Tomás,Romero,New York City FC,Goalkeeper,104000.0,104000.0,17
+Talles Magno Bacelar Martins,Talles Magno,Bacelar Martins,New York City FC,Left Wing,950000.0,1065000.0,17
+Malachi Jones,Malachi,Jones,New York City FC,Left Wing,80622.0,80622.0,17
+Agustín Ojeda,Agustín,Ojeda,New York City FC,Left Wing,510000.0,577833.0,17
+Nico Cavallo,Nico,Cavallo,New York City FC,Left-back,80622.0,82470.0,17
+Kevin O'Toole,Kevin,O'Toole,New York City FC,Left-back,225000.0,246667.0,17
+Julián Fernández,Julián,Fernández,New York City FC,Right Wing,660000.0,724300.0,17
+Hannes Wolf,Hannes,Wolf,New York City FC,Right Wing,1400000.0,1510000.0,17
+Drew Baiera,Drew,Baiera,New York City FC,Right-back,104000.0,109936.0,17
+Mitja Ilenič,Mitja,Ilenič,New York City FC,Right-back,300000.0,391700.0,17
+Tayvon Gray,Tayvon,Gray,New York City FC,Right-back,103992.0,215492.0,17
+Wikelman Carmona,Wikelman,Carmona,New York Red Bulls,Attacking Midfield,495000.0,500000.0,17
+Wiktor Bogacz,Wiktor,Bogacz,New York Red Bulls,Center Forward,390000.0,516240.0,17
+Roald Mitchell,Roald,Mitchell,New York Red Bulls,Center Forward,104000.0,124408.0,17
+Tanner Rosborough,Tanner,Rosborough,New York Red Bulls,Center Forward,80622.0,97640.0,17
+Julian Hall,Julian,Hall,New York Red Bulls,Center Forward,125000.0,207241.0,17
+Eric-Maxim Choupo-Moting,Eric-Maxim,Choupo-Moting,New York Red Bulls,Center Forward,3200000.0,3530667.0,17
+Noah Eile,Noah,Eile,New York Red Bulls,Center-back,440000.0,493200.0,17
+Sean Nealis,Sean,Nealis,New York Red Bulls,Center-back,550000.0,626250.0,17
+Alexander Hack,Alexander,Hack,New York Red Bulls,Center-back,930000.0,1031400.0,17
+Tim Parker,Tim,Parker,New York Red Bulls,Center-back,300000.0,347500.0,17
+Adri Mehmeti,Adri,Mehmeti,New York Red Bulls,Central Midfield,80622.0,126202.0,17
+Peter Stroud,Peter,Stroud,New York Red Bulls,Central Midfield,125000.0,145003.0,17
+Ronald Donkor,Ronald,Donkor,New York Red Bulls,Central Midfield,140000.0,165400.0,17
+Aiden Jarvis,Aiden,Jarvis,New York Red Bulls,Defensive Midfield,80622.0,97707.0,17
+Daniel Edelman,Daniel,Edelman,New York Red Bulls,Defensive Midfield,465000.0,465000.0,18
+Gustav Berggren,Gustav,Berggren,New York Red Bulls,Defensive Midfield,999996.0,1109996.0,18
+Carlos Coronel,Carlos,Coronel,New York Red Bulls,Goalkeeper,550000.0,599649.0,18
+AJ Marcucci,AJ,Marcucci,New York Red Bulls,Goalkeeper,135000.0,152425.0,18
+John McCarthy,John,McCarthy,New York Red Bulls,Goalkeeper,452000.0,474600.0,18
+Aidan Stokes,Aidan,Stokes,New York Red Bulls,Goalkeeper,80622.0,97390.0,18
+Lewis Morgan,Lewis,Morgan,New York Red Bulls,Left Wing,1250000.0,1479358.0,18
+Mohammed Sofo,Mohammed,Sofo,New York Red Bulls,Left Wing,130000.0,188000.0,18
+Andy Rojas,Andy,Rojas,New York Red Bulls,Left Wing,129996.0,147327.0,18
+Emil Forsberg,Emil,Forsberg,New York Red Bulls,Left Wing,5405000.0,6035625.0,18
+Rafael Mosquera,Rafael,Mosquera,New York Red Bulls,Left Wing,80622.0,92522.0,18
+Raheem Edwards,Raheem,Edwards,New York Red Bulls,Left-back,375000.0,414340.0,18
+Marcelo Morales,Marcelo,Morales,New York Red Bulls,Left-back,300000.0,447375.0,18
+Omar Valencia,Omar,Valencia,New York Red Bulls,Left-back,80622.0,92997.0,18
+Curtis Ofori,Curtis,Ofori,New York Red Bulls,Left-back,125000.0,133750.0,18
+Dennis Gjengaar,Dennis,Gjengaar,New York Red Bulls,Right Wing,360000.0,418769.0,18
+Cameron Harper,Cameron,Harper,New York Red Bulls,Right Wing,360000.0,401750.0,18
+Serge Ngoma Jr.,Serge,Ngoma Jr.,New York Red Bulls,Right Wing,165000.0,193700.0,18
+Juan Mina,Juan,Mina,New York Red Bulls,Right-back,162000.0,177432.0,18
+Dylan Nealis,Dylan,Nealis,New York Red Bulls,Right-back,385000.0,385000.0,18
+Kyle Duncan,Kyle,Duncan,New York Red Bulls,Right-back,500000.0,555750.0,18
+Martín Ojeda,Martín,Ojeda,Orlando City SC,Attacking Midfield,960000.0,1032600.0,18
+Luis Muriel,Luis,Muriel,Orlando City SC,Center Forward,2500000.0,4003333.0,18
+Favian Loyola,Favian,Loyola,Orlando City SC,Center Forward,104000.0,106135.0,18
+Duncan McGuire,Duncan,McGuire,Orlando City SC,Center Forward,540000.0,861000.0,18
+David Brekalo,David,Brekalo,Orlando City SC,Center-back,600000.0,683000.0,18
+Robin Jansson,Robin,Jansson,Orlando City SC,Center-back,900000.0,996667.0,18
+Thomas Williams,Thomas,Williams,Orlando City SC,Center-back,150000.0,163875.0,18
+Rodrigo Schlegel,Rodrigo,Schlegel,Orlando City SC,Center-back,500000.0,609667.0,18
+Eduard Atuesta,Eduard,Atuesta,Orlando City SC,Central Midfield,600000.0,725000.0,18
+Wilder Cartagena,Wilder,Cartagena,Orlando City SC,Defensive Midfield,480000.0,520250.0,18
+Joran Gerbet,Joran,Gerbet,Orlando City SC,Defensive Midfield,80622.0,80622.0,18
+Colin Guske,Colin,Guske,Orlando City SC,Defensive Midfield,80622.0,91427.0,18
+Zakaria Taifi,Zakaria,Taifi,Orlando City SC,Defensive Midfield,80622.0,92520.0,18
+César Araújo,César,Araújo,Orlando City SC,Defensive Midfield,509000.0,548000.0,19
+Pedro Gallese,Pedro,Gallese,Orlando City SC,Goalkeeper,960000.0,1249333.0,19
+Carlos Mercado,Carlos,Mercado,Orlando City SC,Goalkeeper,104000.0,104000.0,19
+Javier Otero,Javier,Otero,Orlando City SC,Goalkeeper,120000.0,123750.0,19
+Iván Angulo,Iván,Angulo,Orlando City SC,Left Wing,525000.0,557660.0,19
+Tyrese Spicer,Tyrese,Spicer,Orlando City SC,Left Wing,80622.0,83122.0,19
+Yutaro Tsukada,Yutaro,Tsukada,Orlando City SC,Left Wing,80622.0,80622.0,19
+Tahir Reid-Brown,Tahir,Reid-Brown,Orlando City SC,Left-back,104000.0,118508.0,19
+Adrián Marín,Adrián,Marín,Orlando City SC,Left-back,325000.0,377972.0,19
+Gustavo Caraballo,Gustavo,Caraballo,Orlando City SC,Right Wing,80622.0,86997.0,19
+Shak Mohammed,Shak,Mohammed,Orlando City SC,Right Wing,120000.0,126000.0,19
+Nicolás Rodríguez,Nicolás,Rodríguez,Orlando City SC,Right Wing,180000.0,200500.0,19
+Marco Pašalić,Marco,Pašalić,Orlando City SC,Right Wing,1600000.0,1650667.0,19
+Alex Freeman,Alex,Freeman,Orlando City SC,Right-back,104000.0,108000.0,19
+Kyle Smith,Kyle,Smith,Orlando City SC,Right-back,270000.0,318000.0,19
+Dagur Dan Thórhallsson,Dagur Dan,Thórhallsson,Orlando City SC,Right-back,364996.0,411121.0,19
+Jeremy Rafanello,Jeremy,Rafanello,Philadelphia Union,Attacking Midfield,140000.0,161125.0,19
+Cavan Sullivan,Cavan,Sullivan,Philadelphia Union,Attacking Midfield,200000.0,364000.0,19
+Tai Baribo,Tai,Baribo,Philadelphia Union,Center Forward,700000.0,810000.0,19
+Markus Anderson,Markus,Anderson,Philadelphia Union,Center Forward,120000.0,122000.0,19
+Bruno Damiani,Bruno,Damiani,Philadelphia Union,Center Forward,600000.0,726700.0,19
+Eddy Davis III,Eddy,Davis III,Philadelphia Union,Center Forward,80622.0,82622.0,19
+Chris Donovan,Chris,Donovan,Philadelphia Union,Center Forward,180000.0,200156.0,19
+Sal Olivas,Sal,Olivas,Philadelphia Union,Center Forward,80622.0,104702.0,19
+Milan Iloski,Milan,Iloski,Philadelphia Union,Center Forward,500000.0,552569.0,19
+Mikael Uhre,Mikael,Uhre,Philadelphia Union,Center Forward,2000000.0,2240000.0,19
+Olwethu Makhanya,Olwethu,Makhanya,Philadelphia Union,Center-back,250000.0,288875.0,19
+Neil Pierre,Neil,Pierre,Philadelphia Union,Center-back,80622.0,97020.0,19
+Jakob Glesnes,Jakob,Glesnes,Philadelphia Union,Center-back,1100000.0,1310000.0,19
+Alejandro Bedoya,Alejandro,Bedoya,Philadelphia Union,Central Midfield,104000.0,204500.0,19
+Jovan Lukić,Jovan,Lukić,Philadelphia Union,Central Midfield,285000.0,329875.0,19
+Quinn Sullivan,Quinn,Sullivan,Philadelphia Union,Central Midfield,450000.0,518000.0,19
+Ben Bender,Ben,Bender,Philadelphia Union,Central Midfield,140000.0,150000.0,19
+Jesús Bueno,Jesús,Bueno,Philadelphia Union,Defensive Midfield,300000.0,332625.0,19
+Danley Jean Jacques,Danley,Jean Jacques,Philadelphia Union,Defensive Midfield,600000.0,652100.0,20
+Nick Pariano,Nick,Pariano,Philadelphia Union,Defensive Midfield,80622.0,85815.0,20
+Andre Blake,Andre,Blake,Philadelphia Union,Goalkeeper,1000000.0,1181250.0,20
+George Marks,George,Marks,Philadelphia Union,Goalkeeper,104000.0,104000.0,20
+Andrew Rick,Andrew,Rick,Philadelphia Union,Goalkeeper,80622.0,90537.0,20
+Oliver Semmle,Oliver,Semmle,Philadelphia Union,Goalkeeper,150000.0,166324.0,20
+CJ Olney Jr.,CJ,Olney Jr.,Philadelphia Union,Left Midfield,80622.0,94287.0,20
+Kai Wagner,Kai,Wagner,Philadelphia Union,Left-back,930000.0,1088250.0,20
+Isaiah LeFlore,Isaiah,LeFlore,Philadelphia Union,Left-back,104000.0,113363.0,20
+Indiana Vassilev,Indiana,Vassilev,Philadelphia Union,Right Wing,350000.0,381750.0,20
+Olivier Mbaizo,Olivier,Mbaizo,Philadelphia Union,Right-back,430000.0,472875.0,20
+Nathan Harriel,Nathan,Harriel,Philadelphia Union,Right-back,290000.0,312800.0,20
+Frankie Westfield,Frankie,Westfield,Philadelphia Union,Right-back,80622.0,92127.0,20
+David Da Costa,David,Da Costa,Portland Timbers,Attacking Midfield,2725000.0,3425000.0,20
+Matías Rojas,Matías,Rojas,Portland Timbers,Attacking Midfield,559929.0,743262.0,20
+Gage Guerra,Gage,Guerra,Portland Timbers,Center Forward,80622.0,80622.0,20
+Kevin Kelsy,Kevin,Kelsy,Portland Timbers,Center Forward,612000.0,752804.0,20
+Felipe Mora,Felipe,Mora,Portland Timbers,Center Forward,1275000.0,1472750.0,20
+Jonathan Rodríguez,Jonathan,Rodríguez,Portland Timbers,Center Forward,2775000.0,3627500.0,20
+Zac McGraw,Zac,McGraw,Portland Timbers,Center-back,275000.0,321750.0,20
+Kamal Miller,Kamal,Miller,Portland Timbers,Center-back,770004.0,795004.0,20
+Dario Župarić,Dario,Župarić,Portland Timbers,Center-back,735000.0,907950.0,20
+Finn Surman,Finn,Surman,Portland Timbers,Center-back,200000.0,226983.0,20
+Cristhian Paredes,Cristhian,Paredes,Portland Timbers,Central Midfield,610000.0,714000.0,20
+Diego Chará,Diego,Chará,Portland Timbers,Central Midfield,725000.0,725000.0,20
+Felipe Carballo,Felipe,Carballo,Portland Timbers,Central Midfield,950000.0,988333.0,20
+Joao Ortiz,Joao,Ortiz,Portland Timbers,Defensive Midfield,475000.0,525625.0,20
+David Ayala,David,Ayala,Portland Timbers,Defensive Midfield,425000.0,477000.0,20
+Maxime Crépeau,Maxime,Crépeau,Portland Timbers,Goalkeeper,585000.0,648333.0,20
+Trey Muse,Trey,Muse,Portland Timbers,Goalkeeper,104000.0,104000.0,20
+Hunter Sulte,Hunter,Sulte,Portland Timbers,Goalkeeper,135000.0,138042.0,20
+James Pantemis,James,Pantemis,Portland Timbers,Goalkeeper,200000.0,220833.0,20
+Antony Alves Santos,Antony,Alves Santos,Portland Timbers,Left Wing,490000.0,555342.0,20
+Ariel Lassiter,Ariel,Lassiter,Portland Timbers,Left Wing,315000.0,348000.0,20
+Kristoffer Velde,Kristoffer,Velde,Portland Timbers,Left Wing,2280000.0,3027000.0,21
+Ian Smith,Ian,Smith,Portland Timbers,Left-back,80622.0,80622.0,21
+Jimer Fory,Jimer,Fory,Portland Timbers,Left-back,335000.0,355000.0,21
+Omir Fernandez,Omir,Fernandez,Portland Timbers,Right Wing,600000.0,661875.0,21
+Eric Miller,Eric,Miller,Portland Timbers,Right-back,104000.0,104000.0,21
+Juan Mosquera,Juan,Mosquera,Portland Timbers,Right-back,345000.0,411650.0,21
+Owen Anderson,Owen,Anderson,Real Salt Lake,Attacking Midfield,80622.0,86512.0,21
+Victor Olatunji,Victor,Olatunji,Real Salt Lake,Center Forward,600000.0,626500.0,21
+Ariath Piol,Ariath,Piol,Real Salt Lake,Center Forward,282000.0,336859.0,21
+Marcos Zambrano,Marcos,Zambrano,Real Salt Lake,Center Forward,80622.0,102881.0,21
+Forster Ajago,Forster,Ajago,Real Salt Lake,Center Forward,80622.0,80622.0,21
+Jesus Barea,Jesus,Barea,Real Salt Lake,Center Forward,80622.0,82358.0,21
+Willy Agada,Willy,Agada,Real Salt Lake,Center Forward,500000.0,546875.0,21
+Rwan Philipe Rodrigues de Souza Cruz,Rwan Philipe,Rodrigues de Souza Cruz,Real Salt Lake,Center Forward,1700000.0,1858426.0,21
+Kobi Henry,Kobi,Henry,Real Salt Lake,Center-back,104000.0,109982.0,21
+Justen Glad,Justen,Glad,Real Salt Lake,Center-back,1150000.0,1330000.0,21
+Brayan Vera,Brayan,Vera,Real Salt Lake,Center-back,500004.0,557004.0,21
+Zack Farnsworth,Zack,Farnsworth,Real Salt Lake,Center-back,80622.0,80622.0,21
+Philip Quinton,Philip,Quinton,Real Salt Lake,Center-back,125000.0,125000.0,21
+Nelson Palacio,Nelson,Palacio,Real Salt Lake,Central Midfield,380000.0,423167.0,21
+Noel Caliskan,Noel,Caliskan,Real Salt Lake,Central Midfield,104000.0,104000.0,21
+Pablo Ruiz,Pablo,Ruiz,Real Salt Lake,Central Midfield,825000.0,911500.0,21
+Luca Moisa,Luca,Moisa,Real Salt Lake,Central Midfield,104000.0,104000.0,21
+Jude Wellings,Jude,Wellings,Real Salt Lake,Central Midfield,140000.0,160000.0,21
+Braian Ojeda,Braian,Ojeda,Real Salt Lake,Central Midfield,650000.0,708653.0,21
+Emeka Eneli,Emeka,Eneli,Real Salt Lake,Defensive Midfield,375000.0,416000.0,21
+Kevon Lambert,Kevon,Lambert,Real Salt Lake,Defensive Midfield,200000.0,218150.0,21
+Mason Stajduhar,Mason,Stajduhar,Real Salt Lake,Goalkeeper,154000.0,169650.0,21
+Rafael Cabral Barbosa,Rafael,Cabral Barbosa,Real Salt Lake,Goalkeeper,450000.0,643750.0,21
+Max Kerkvliet,Max,Kerkvliet,Real Salt Lake,Goalkeeper,80622.0,80622.0,21
+Zac MacMath,Zac,MacMath,Real Salt Lake,Goalkeeper,250000.0,250000.0,21
+Diego Luna,Diego,Luna,Real Salt Lake,Left Midfield,450000.0,499833.0,21
+Matthew Bell,Matthew,Bell,Real Salt Lake,Left Wing,80622.0,81068.0,21
+Diogo Gonçalves,Diogo,Gonçalves,Real Salt Lake,Left Wing,1650000.0,1797108.0,21
+Sam Junqua,Sam,Junqua,Real Salt Lake,Left-back,300000.0,312368.0,22
+Tommy Silva,Tommy,Silva,Real Salt Lake,Left-back,80622.0,86604.0,22
+Alexandros Katranis,Alexandros,Katranis,Real Salt Lake,Left-back,425000.0,494875.0,22
+Luis Rivera,Luis,Rivera,Real Salt Lake,Left-back,160000.0,171100.0,22
+Tyler Wolff,Tyler,Wolff,Real Salt Lake,Right Wing,160000.0,160000.0,22
+Zavier Gozo,Zavier,Gozo,Real Salt Lake,Right Wing,80622.0,93345.0,22
+Johnny Russell,Johnny,Russell,Real Salt Lake,Right Wing,300000.0,325500.0,22
+Aiden Hezarkhani,Aiden,Hezarkhani,Real Salt Lake,Right Wing,80622.0,86980.0,22
+Omar Marquez,Omar,Marquez,Real Salt Lake,Right Wing,80622.0,96197.0,22
+Javain Brown,Javain,Brown,Real Salt Lake,Right-back,300000.0,313688.0,22
+DeAndre Yedlin,DeAndre,Yedlin,Real Salt Lake,Right-back,900000.0,948750.0,22
+Gio Villa,Gio,Villa,Real Salt Lake,Right-back,80622.0,83955.0,22
+Maxime Chanot,Maxime,Chanot,Retired,Center-back,400000.0,400000.0,22
+Steve Birnbaum,Steve,Birnbaum,Retired,Center-back,815000.0,815000.0,22
+Onni Valakari,Onni,Valakari,San Diego FC,Attacking Midfield,650000.0,726800.0,22
+Corey Baird,Corey,Baird,San Diego FC,Center Forward,676534.0,744241.0,22
+Marcus Ingvartsen,Marcus,Ingvartsen,San Diego FC,Center Forward,1740000.0,1740000.0,22
+Anisse Saidi,Anisse,Saidi,San Diego FC,Center Forward,80622.0,94512.0,22
+Tomás Ángel,Tomás,Ángel,San Diego FC,Center Forward,325000.0,443750.0,22
+Paddy McNair,Paddy,McNair,San Diego FC,Center-back,700000.0,762803.0,22
+Ian Pilcher,Ian,Pilcher,San Diego FC,Center-back,80622.0,80622.0,22
+Andrés Reyes,Andrés,Reyes,San Diego FC,Center-back,732000.0,807000.0,22
+Christopher McVey,Christopher,McVey,San Diego FC,Center-back,445000.0,496813.0,22
+Heine Gikling Bruseth,Heine Gikling,Bruseth,San Diego FC,Central Midfield,200000.0,242471.0,22
+Alejandro Alvarado,Alejandro,Alvarado,San Diego FC,Central Midfield,80622.0,88144.0,22
+Luca de la Torre,Luca,de la Torre,San Diego FC,Central Midfield,1444528.0,1644295.0,22
+Manu Duah,Manu,Duah,San Diego FC,Defensive Midfield,80622.0,84622.0,22
+Aníbal Godoy,Aníbal,Godoy,San Diego FC,Defensive Midfield,375000.0,408333.0,22
+Pedro Soma,Pedro,Soma,San Diego FC,Defensive Midfield,225000.0,275453.0,22
+Jeppe Tverskov,Jeppe,Tverskov,San Diego FC,Defensive Midfield,700000.0,700000.0,22
+CJ dos Santos,CJ,dos Santos,San Diego FC,Goalkeeper,300000.0,340875.0,22
+Duran Ferree,Duran,Ferree,San Diego FC,Goalkeeper,80622.0,80622.0,22
+Pablo Sisniega,Pablo,Sisniega,San Diego FC,Goalkeeper,104000.0,130467.0,22
+Emmanuel Boateng,Emmanuel,Boateng,San Diego FC,Left Midfield,300000.0,331500.0,22
+Amahl Pellegrino,Amahl,Pellegrino,San Diego FC,Left Wing,850000.0,912500.0,23
+Alex Mighten,Alex,Mighten,San Diego FC,Left Wing,250000.0,257292.0,23
+Hirving Lozano,Hirving,Lozano,San Diego FC,Left Wing,6000000.0,7633333.0,23
+Luca Bombino,Luca,Bombino,San Diego FC,Left-back,80622.0,80622.0,23
+Aiden Harangi,Aiden,Harangi,San Diego FC,Left-back,80622.0,80622.0,23
+Franco Negri,Franco,Negri,San Diego FC,Left-back,270000.0,297500.0,23
+David Vazquez,David,Vazquez,San Diego FC,Right Midfield,104000.0,119880.0,23
+Anders Dreyer,Anders,Dreyer,San Diego FC,Right Wing,2117647.0,2434314.0,23
+Leo Duru,Leo,Duru,San Diego FC,Right-back,80622.0,98234.0,23
+Willy Kumado,Willy,Kumado,San Diego FC,Right-back,104000.0,116435.0,23
+Hernán López Muñoz,Hernán,López Muñoz,San Jose Earthquakes,Attacking Midfield,850000.0,1020000.0,23
+Josef Martínez,Josef,Martínez,San Jose Earthquakes,Center Forward,1300000.0,1450000.0,23
+Ousseni Bouda,Ousseni,Bouda,San Jose Earthquakes,Center Forward,150000.0,152500.0,23
+Preston Judd,Preston,Judd,San Jose Earthquakes,Center Forward,185000.0,234375.0,23
+Cristian Arango,Cristian,Arango,San Jose Earthquakes,Center Forward,2000000.0,2216667.0,23
+Antônio Josenildo Rodrigues de Oliveira,Antônio Josenildo,Rodrigues de Oliveira,San Jose Earthquakes,Center-back,700000.0,758000.0,23
+Max Floriani,Max,Floriani,San Jose Earthquakes,Center-back,80622.0,83122.0,23
+Daniel Munie,Daniel,Munie,San Jose Earthquakes,Center-back,104000.0,178000.0,23
+Reid Roberts,Reid,Roberts,San Jose Earthquakes,Center-back,80622.0,80622.0,23
+Dave Romney,Dave,Romney,San Jose Earthquakes,Center-back,858500.0,938000.0,23
+Bruno Wilson,Bruno,Wilson,San Jose Earthquakes,Center-back,1100000.0,1218333.0,23
+Ronaldo Vieira,Ronaldo,Vieira,San Jose Earthquakes,Central Midfield,620000.0,673854.0,23
+Jack Skahan,Jack,Skahan,San Jose Earthquakes,Central Midfield,175000.0,175000.0,23
+Noel Buck,Noel,Buck,San Jose Earthquakes,Central Midfield,115000.0,115000.0,23
+Ian Harkes,Ian,Harkes,San Jose Earthquakes,Central Midfield,450000.0,450000.0,23
+Beau Leroux,Beau,Leroux,San Jose Earthquakes,Central Midfield,80622.0,82526.0,23
+Niko Tsakiris,Niko,Tsakiris,San Jose Earthquakes,Central Midfield,165000.0,169167.0,23
+Kaedren Spivey,Kaedren,Spivey,San Jose Earthquakes,Central Midfield,80622.0,83622.0,23
+Cruz Medina,Cruz,Medina,San Jose Earthquakes,Central Midfield,140000.0,158394.0,23
+Mark-Anthony Kaye,Mark-Anthony,Kaye,San Jose Earthquakes,Central Midfield,800000.0,800000.0,23
+Nick Fernandez,Nick,Fernandez,San Jose Earthquakes,Defensive Midfield,80622.0,82526.0,23
+Edwyn Mendoza,Edwyn,Mendoza,San Jose Earthquakes,Defensive Midfield,80622.0,93062.0,23
+Daniel de Sousa Britto,Daniel,de Sousa Britto,San Jose Earthquakes,Goalkeeper,700000.0,742500.0,23
+Francesco Montali,Francesco,Montali,San Jose Earthquakes,Goalkeeper,104000.0,107178.0,23
+Earl Edwards Jr.,Earl,Edwards Jr.,San Jose Earthquakes,Goalkeeper,200000.0,210250.0,24
+Benji Kikanović,Benji,Kikanović,San Jose Earthquakes,Left Wing,367000.0,403700.0,24
+Chance Cowell,Chance,Cowell,San Jose Earthquakes,Left Wing,104000.0,104000.0,24
+Vítor Costa,Vítor,Costa,San Jose Earthquakes,Left-back,375000.0,413333.0,24
+DeJuan Jones,DeJuan,Jones,San Jose Earthquakes,Left-back,840000.0,846250.0,24
+Jamar Ricketts,Jamar,Ricketts,San Jose Earthquakes,Left-back,80622.0,82209.0,24
+Cristian Espinoza,Cristian,Espinoza,San Jose Earthquakes,Right Wing,1820000.0,2002000.0,24
+Nick Lima,Nick,Lima,San Jose Earthquakes,Right-back,375000.0,375000.0,24
+Wilson Eisner,Wilson,Eisner,San Jose Earthquakes,Right-back,80622.0,80622.0,24
+Oscar Verhoeven,Oscar,Verhoeven,San Jose Earthquakes,Right-back,125000.0,138395.0,24
+Paul Marie,Paul,Marie,San Jose Earthquakes,Right-back,325000.0,357500.0,24
+Albert Rusnák,Albert,Rusnák,Seattle Sounders FC,Attacking Midfield,2575000.0,2575000.0,24
+Jesús Ferreira,Jesús,Ferreira,Seattle Sounders FC,Center Forward,1585227.0,1828960.0,24
+Jordan Morris,Jordan,Morris,Seattle Sounders FC,Center Forward,2250000.0,2260000.0,24
+Danny Musovski,Danny,Musovski,Seattle Sounders FC,Center Forward,555000.0,585303.0,24
+Osaze De Rosario,Osaze,De Rosario,Seattle Sounders FC,Center Forward,80622.0,80622.0,24
+Yeimar Gómez Andrade,Yeimar,Gómez Andrade,Seattle Sounders FC,Center-back,800000.0,882500.0,24
+Jon Bell,Jon,Bell,Seattle Sounders FC,Center-back,135000.0,135000.0,24
+Leo Burney,Leo,Burney,Seattle Sounders FC,Center-back,80622.0,80622.0,24
+Stuart Hawkins,Stuart,Hawkins,Seattle Sounders FC,Center-back,104000.0,116021.0,24
+Kee-hee Kim,Kee-hee,Kim,Seattle Sounders FC,Center-back,104000.0,104000.0,24
+Jackson Ragen,Jackson,Ragen,Seattle Sounders FC,Center-back,600000.0,610000.0,24
+João Paulo Mior,João Paulo,Mior,Seattle Sounders FC,Central Midfield,600000.0,625000.0,24
+Cristian Roldán,Cristian,Roldán,Seattle Sounders FC,Central Midfield,1545000.0,1666000.0,24
+Obed Vargas,Obed,Vargas,Seattle Sounders FC,Central Midfield,125000.0,134452.0,24
+Danny Leyva,Danny,Leyva,Seattle Sounders FC,Defensive Midfield,325000.0,349900.0,24
+Snyder Brunell,Snyder,Brunell,Seattle Sounders FC,Defensive Midfield,80622.0,90648.0,24
+Jacob Castro,Jacob,Castro,Seattle Sounders FC,Goalkeeper,104000.0,104000.0,24
+Stefan Frei,Stefan,Frei,Seattle Sounders FC,Goalkeeper,600000.0,600000.0,24
+Andrew Thomas,Andrew,Thomas,Seattle Sounders FC,Goalkeeper,200000.0,200000.0,24
+Ryan Kent,Ryan,Kent,Seattle Sounders FC,Left Wing,936000.0,959500.0,24
+Paul Rothrock,Paul,Rothrock,Seattle Sounders FC,Left Wing,104000.0,104000.0,24
+Reed Baker-Whiting,Reed,Baker-Whiting,Seattle Sounders FC,Left-back,150000.0,158000.0,24
+Nouhou Tolo,Nouhou,Tolo,Seattle Sounders FC,Left-back,550000.0,571875.0,24
+Travian Sousa,Travian,Sousa,Seattle Sounders FC,Left-back,80622.0,80622.0,25
+Paul Arriola,Paul,Arriola,Seattle Sounders FC,Right Wing,1000000.0,1142500.0,25
+Pedro de la Vega,Pedro,de la Vega,Seattle Sounders FC,Right Wing,1000000.0,1379000.0,25
+Georgi Minoungou,Georgi,Minoungou,Seattle Sounders FC,Right Wing,104000.0,104000.0,25
+Álex Roldán,Álex,Roldán,Seattle Sounders FC,Right-back,530000.0,530000.0,25
+Kalani Kossa-Rienzi,Kalani,Kossa-Rienzi,Seattle Sounders FC,Right-back,80622.0,80622.0,25
+Cody Baker,Cody,Baker,Seattle Sounders FC,Right-back,104000.0,109704.0,25
+Manu García,Manu,García,Sporting Kansas City,Attacking Midfield,2100000.0,2325313.0,25
+Memo Rodríguez,Memo,Rodríguez,Sporting Kansas City,Attacking Midfield,104000.0,114966.0,25
+Erik Thommy,Erik,Thommy,Sporting Kansas City,Attacking Midfield,1500000.0,1606250.0,25
+Dejan Joveljić,Dejan,Joveljić,Sporting Kansas City,Center Forward,3000000.0,3306250.0,25
+Santiago Muñóz,Santiago,Muñóz,Sporting Kansas City,Center Forward,300000.0,335026.0,25
+Mason Toye,Mason,Toye,Sporting Kansas City,Center Forward,350000.0,392500.0,25
+Khiry Shelton,Khiry,Shelton,Sporting Kansas City,Center Forward,725000.0,775000.0,25
+Joaquín Fernández,Joaquín,Fernández,Sporting Kansas City,Center-back,1000000.0,1072083.0,25
+Alán Montes,Alán,Montes,Sporting Kansas City,Center-back,400000.0,422500.0,25
+Jansen Miller,Jansen,Miller,Sporting Kansas City,Center-back,80622.0,82302.0,25
+Robert Voloder,Robert,Voloder,Sporting Kansas City,Center-back,550000.0,577860.0,25
+Zorhan Bassong,Zorhan,Bassong,Sporting Kansas City,Central Midfield,104000.0,114237.0,25
+Nemanja Radoja,Nemanja,Radoja,Sporting Kansas City,Defensive Midfield,1300000.0,1390000.0,25
+Jacob Bartlett,Jacob,Bartlett,Sporting Kansas City,Defensive Midfield,80622.0,83622.0,25
+Jack Kortkamp,Jack,Kortkamp,Sporting Kansas City,Goalkeeper,80622.0,82622.0,25
+Ryan Schewe,Ryan,Schewe,Sporting Kansas City,Goalkeeper,80622.0,80622.0,25
+John Pulskamp,John,Pulskamp,Sporting Kansas City,Goalkeeper,250000.0,273500.0,25
+Dániel Sallói,Dániel,Sallói,Sporting Kansas City,Left Wing,1300000.0,1300000.0,25
+Stephen Afrifa,Stephen,Afrifa,Sporting Kansas City,Left Wing,104000.0,104000.0,25
+Tim Leibold,Tim,Leibold,Sporting Kansas City,Left-back,925000.0,926050.0,25
+Logan Ndenbe,Logan,Ndenbe,Sporting Kansas City,Left-back,525000.0,530000.0,25
+Shapi Suleymanov,Shapi,Suleymanov,Sporting Kansas City,Right Wing,800000.0,915028.0,25
+Andrew Brody,Andrew,Brody,Sporting Kansas City,Right-back,275000.0,300678.0,25
+Jake Davis,Jake,Davis,Sporting Kansas City,Right-back,400000.0,412500.0,25
+Ian James,Ian,James,Sporting Kansas City,Right-back,80622.0,85220.0,25
+Tomas Ostrák,Tomas,Ostrák,St. Louis City SC,Attacking Midfield,700000.0,801000.0,25
+Caden Glover,Caden,Glover,St. Louis City SC,Center Forward,104000.0,109000.0,25
+Sang-bin Jeong,Sang-bin,Jeong,St. Louis City SC,Center Forward,630750.0,737458.0,26
+João Klauss de Mello,João,Klauss de Mello,St. Louis City SC,Center Forward,1230000.0,1370284.0,26
+Brendan McSorley,Brendan,McSorley,St. Louis City SC,Center Forward,80622.0,80622.0,26
+Cedric Teuchert,Cedric,Teuchert,St. Louis City SC,Center Forward,1200000.0,1342500.0,26
+Simon Becher,Simon,Becher,St. Louis City SC,Center Forward,218000.0,239273.0,26
+Jake Girdwood-Reich,Jake,Girdwood-Reich,St. Louis City SC,Center-back,242250.0,281027.0,26
+Timo Baumgartl,Timo,Baumgartl,St. Louis City SC,Center-back,550000.0,643333.0,26
+Henry Kessler,Henry,Kessler,St. Louis City SC,Center-back,1300000.0,1333333.0,26
+Fallou Fall,Fallou,Fall,St. Louis City SC,Center-back,364000.0,462419.0,26
+Kyle Hiebert,Kyle,Hiebert,St. Louis City SC,Center-back,240000.0,269000.0,26
+Michael Wentzel,Michael,Wentzel,St. Louis City SC,Center-back,80622.0,80622.0,26
+Joshua Yaro,Joshua,Yaro,St. Louis City SC,Center-back,185000.0,204500.0,26
+Marcel Hartel,Marcel,Hartel,St. Louis City SC,Central Midfield,1797600.0,2183113.0,26
+Miguel Perez,Miguel,Perez,St. Louis City SC,Central Midfield,104000.0,104000.0,26
+Eduard Löwen,Eduard,Löwen,St. Louis City SC,Central Midfield,1250000.0,1394250.0,26
+Alfredo Morales,Alfredo,Morales,St. Louis City SC,Central Midfield,188571.0,205571.0,26
+Chris Durkin,Chris,Durkin,St. Louis City SC,Defensive Midfield,475000.0,520000.0,26
+Seth Antwi,Seth,Antwi,St. Louis City SC,Defensive Midfield,104000.0,104000.0,26
+Ben Lundt,Ben,Lundt,St. Louis City SC,Goalkeeper,160000.0,172833.0,26
+Roman Bürki,Roman,Bürki,St. Louis City SC,Goalkeeper,1575000.0,1707469.0,26
+Christian Olivares,Christian,Olivares,St. Louis City SC,Goalkeeper,80622.0,80622.0,26
+MyKhi Joyner,MyKhi,Joyner,St. Louis City SC,Left Midfield,80622.0,97902.0,26
+Célio Antonio Pompeu Pinheiro Martins,Célio Antonio,Pompeu Pinheiro Martins,St. Louis City SC,Left Wing,218250.0,253144.0,26
+Selmir Pidro,Selmir,Pidro,St. Louis City SC,Left-back,325000.0,374375.0,26
+Devin Padelford,Devin,Padelford,St. Louis City SC,Left-back,114000.0,121000.0,26
+Jayden Reid,Jayden,Reid,St. Louis City SC,Left-back,104000.0,104000.0,26
+Conrad Wallem,Conrad,Wallem,St. Louis City SC,Right Midfield,448000.0,499875.0,26
+Rasmus Alm,Rasmus,Alm,St. Louis City SC,Right Wing,279500.0,343925.0,26
+Jaziel Orozco,Jaziel,Orozco,St. Louis City SC,Right-back,80622.0,80622.0,26
+Tyson Pearce,Tyson,Pearce,St. Louis City SC,Right-back,104000.0,104000.0,26
+Tomas Totland,Tomas,Totland,St. Louis City SC,Right-back,300000.0,341763.0,26
+Akil Watts,Akil,Watts,St. Louis City SC,Right-back,104000.0,104000.0,26
+Joseph Zalinsky,Joseph,Zalinsky,St. Louis City SC,Right-back,80622.0,82638.0,26
+Djordje Mihailovic,Djordje,Mihailovic,Toronto FC,Attacking Midfield,2158335.0,2278335.0,26
+Cassius Mailula,Cassius,Mailula,Toronto FC,Center Forward,325000.0,341003.0,27
+Hugo Mbongue,Hugo,Mbongue,Toronto FC,Center Forward,135000.0,146427.0,27
+Deandre Kerr,Deandre,Kerr,Toronto FC,Center Forward,120000.0,125319.0,27
+Charlie Sharp,Charlie,Sharp,Toronto FC,Center Forward,80622.0,80622.0,27
+Jules-Anthony Vilsaint,Jules-Anthony,Vilsaint,Toronto FC,Center Forward,125000.0,131875.0,27
+Adam Pearlman,Adam,Pearlman,Toronto FC,Center-back,104000.0,117300.0,27
+Zane Monlouis,Zane,Monlouis,Toronto FC,Center-back,115000.0,127891.0,27
+Kevin Long,Kevin,Long,Toronto FC,Center-back,430000.0,468521.0,27
+Nicksoen Gomis,Nicksoen,Gomis,Toronto FC,Center-back,80622.0,80622.0,27
+Lazar Stefanović,Lazar,Stefanović,Toronto FC,Center-back,80622.0,92528.0,27
+Sigurd Rosted,Sigurd,Rosted,Toronto FC,Center-back,800000.0,805000.0,27
+José Cifuentes,José,Cifuentes,Toronto FC,Central Midfield,1210000.0,1405000.0,27
+Jonathan Osorio,Jonathan,Osorio,Toronto FC,Central Midfield,1000000.0,1183333.0,27
+Maxime Dominguez,Maxime,Dominguez,Toronto FC,Central Midfield,235000.0,337577.0,27
+Markus Cimermancic,Markus,Cimermancic,Toronto FC,Central Midfield,80622.0,94478.0,27
+Alonso Coello,Alonso,Coello,Toronto FC,Central Midfield,200012.0,235012.0,27
+Sean Johnson,Sean,Johnson,Toronto FC,Goalkeeper,621250.0,1063125.0,27
+Adisa De Rosario,Adisa,De Rosario,Toronto FC,Goalkeeper,80622.0,97235.0,27
+Luka Gavran,Luka,Gavran,Toronto FC,Goalkeeper,104000.0,128475.0,27
+Nathaniel Edwards,Nathaniel,Edwards,Toronto FC,Left Midfield,80622.0,86604.0,27
+Derrick Etienne Jr.,Derrick,Etienne Jr.,Toronto FC,Left Wing,745566.0,745566.0,27
+Raoul Petretta,Raoul,Petretta,Toronto FC,Left-back,775000.0,854750.0,27
+Malik Henry,Malik,Henry,Toronto FC,Right Midfield,80622.0,80622.0,27
+Kosi Thompson,Kosi,Thompson,Toronto FC,Right Midfield,120000.0,125260.0,27
+Theo Corbeanu,Theo,Corbeanu,Toronto FC,Right Wing,365000.0,411625.0,27
+Henry Wingo,Henry,Wingo,Toronto FC,Right-back,625000.0,696031.0,27
+Kobe Franklin,Kobe,Franklin,Toronto FC,Right-back,125000.0,135802.0,27
+Richie Laryea,Richie,Laryea,Toronto FC,Right-back,830000.0,1169438.0,27
+Liam MacKenzie,Liam,MacKenzie,Vancouver Whitecaps,Attacking Midfield,80622.0,96047.0,27
+Thomas Müller,Thomas,Müller,Vancouver Whitecaps,Attacking Midfield,1284456.0,1436956.0,27
+Ryan Gauld,Ryan,Gauld,Vancouver Whitecaps,Attacking Midfield,3500000.0,3675000.0,27
+Brian White,Brian,White,Vancouver Whitecaps,Center Forward,1000000.0,1000000.0,27
+Rayan Elloumi,Rayan,Elloumi,Vancouver Whitecaps,Center Forward,80622.0,96268.0,27
+Nelson Pierre,Nelson,Pierre,Vancouver Whitecaps,Center Forward,104000.0,118116.0,27
+Daniel Ríos,Daniel,Ríos,Vancouver Whitecaps,Center Forward,147600.0,188880.0,28
+Nicolas Fleuriau Chateau,Nicolas,Fleuriau Chateau,Vancouver Whitecaps,Center Forward,80622.0,80622.0,28
+Belal Halbouni,Belal,Halbouni,Vancouver Whitecaps,Center-back,165000.0,165000.0,28
+Mathías Laborda,Mathías,Laborda,Vancouver Whitecaps,Center-back,900000.0,1043625.0,28
+Mark O'Neill,Mark,O'Neill,Vancouver Whitecaps,Center-back,80622.0,80622.0,28
+Joedrick Pupe,Joedrick,Pupe,Vancouver Whitecaps,Center-back,420000.0,460600.0,28
+Sebastian Schonlau,Sebastian,Schonlau,Vancouver Whitecaps,Center-back,720000.0,776833.0,28
+Ranko Veselinović,Ranko,Veselinović,Vancouver Whitecaps,Center-back,670000.0,737125.0,28
+Tristan Blackmon,Tristan,Blackmon,Vancouver Whitecaps,Center-back,800000.0,800000.0,28
+Sebastian Berhalter,Sebastian,Berhalter,Vancouver Whitecaps,Central Midfield,385000.0,385000.0,28
+Jeevan Badwal,Jeevan,Badwal,Vancouver Whitecaps,Central Midfield,80622.0,80622.0,28
+Andrés Cubas,Andrés,Cubas,Vancouver Whitecaps,Defensive Midfield,1050000.0,1146375.0,28
+J.C. Ngando,J.C.,Ngando,Vancouver Whitecaps,Defensive Midfield,104000.0,104000.0,28
+Ralph Priso,Ralph,Priso,Vancouver Whitecaps,Defensive Midfield,104000.0,118167.0,28
+Max Anchor,Max,Anchor,Vancouver Whitecaps,Goalkeeper,104000.0,111442.0,28
+Isaac Boehmer,Isaac,Boehmer,Vancouver Whitecaps,Goalkeeper,104000.0,104000.0,28
+Yohei Takaoka,Yohei,Takaoka,Vancouver Whitecaps,Goalkeeper,756000.0,873713.0,28
+Adrián Zendejas,Adrián,Zendejas,Vancouver Whitecaps,Goalkeeper,104000.0,104000.0,28
+Ali Ahmed,Ali,Ahmed,Vancouver Whitecaps,Left Midfield,150000.0,159375.0,28
+Jayden Nelson,Jayden,Nelson,Vancouver Whitecaps,Left Wing,360000.0,414000.0,28
+Kenji Cabrera,Kenji,Cabrera,Vancouver Whitecaps,Left Wing,350000.0,390053.0,28
+Tate Johnson,Tate,Johnson,Vancouver Whitecaps,Left-back,80622.0,81622.0,28
+Sam Adekugbe,Sam,Adekugbe,Vancouver Whitecaps,Left-back,875000.0,963000.0,28
+Emmanuel Sabbi,Emmanuel,Sabbi,Vancouver Whitecaps,Right Wing,900000.0,987750.0,28
+Giuseppe Bovalina,Giuseppe,Bovalina,Vancouver Whitecaps,Right-back,104000.0,116980.0,28
+Édier Ocampo,Édier,Ocampo,Vancouver Whitecaps,Right-back,375000.0,428299.0,28
+Tom Pearce,Tom,Pearce,Without a Club,Left-back,450000.0,450000.0,28
